@@ -1,302 +1,302 @@
 [
   {
     "rank": 1,
-    "category": "Crime",
-    "headline": "Extortion Demand Alleged in Calangute Casino Firing",
-    "summary": "Kawthankar has alleged that a Rs 10 crore extortion demand was the motive behind the firing incident outside a casino in Calangute."
+    "category": "Politics",
+    "headline": "73 Police Sub-Inspectors Transferred Ahead of 2027 Goa Polls",
+    "summary": "The Goa Police department has reshuffled 73 sub-inspectors across the state. The transfers come as part of administrative preparations ahead of the 2027 Goa Assembly elections."
   },
   {
     "rank": 2,
-    "category": "Crime",
-    "headline": "Shots Fired Outside Goa Casino Following Extortion Call",
-    "summary": "Shots were fired outside a Goa casino after a Rs 10 crore extortion demand was allegedly made by the Lawrence Bishnoi gang."
+    "category": "Civic",
+    "headline": "Statewide Reshuffle: 20 Police Inspectors and 73 PSIs Moved",
+    "summary": "Goa Police has issued transfer orders for 20 inspectors and 73 sub-inspectors across various stations. The reassignments aim to reorganize police management state-wide."
   },
   {
     "rank": 3,
-    "category": "Crime",
-    "headline": "Manhunt Underway After Firing Outside Goa Casino",
-    "summary": "Police have launched a search operation to track down suspects involved in a firing incident outside a casino in Goa."
+    "category": "Politics",
+    "headline": "Major Goa Police Shuffle Transfers 20 PIs and 72 PSIs",
+    "summary": "Authorities in Goa have carried out a major police reshuffle ahead of upcoming elections. The restructuring affects 20 police inspectors and over 70 sub-inspectors."
   },
   {
     "rank": 4,
-    "category": "General",
-    "headline": "Thousands Celebrate St Francis Xavier Feast at Bhatpal",
-    "summary": "Thousands of devotees gathered at the Bhatpal church to celebrate the feast of St Francis Xavier."
+    "category": "Politics",
+    "headline": "Goa Assembly to Convene Dec 11 for Women's Quota Delimitation Bill",
+    "summary": "The Goa Legislative Assembly will meet on December 11 to consider the delimitation bill. The session focuses on ratifying central provisions linked to women's reservation."
   },
   {
     "rank": 5,
-    "category": "General",
-    "headline": "Bishop Pinheiro Calls to Protect Goa from Destruction",
-    "summary": "Bishop Pinheiro urged people to pledge and stand against the destruction of Goa."
+    "category": "Politics",
+    "headline": "Goa Assembly Session Rescheduled to Dec 11 for 132nd Amendment",
+    "summary": "The upcoming Goa Assembly session has been advanced to December 11. Lawmakers will assemble to ratify the 132nd Constitutional Amendment Bill."
   },
   {
     "rank": 6,
-    "category": "General",
-    "headline": "Bishop Pinheiro Questions Protection of Goa's Environment",
-    "summary": "Bishop Pinheiro raised concerns about Goa's preservation, asking whether the state is being protected or destroyed."
+    "category": "Politics",
+    "headline": "Special Goa Assembly Session Called Dec 11 on Women's Reservation",
+    "summary": "A special sitting of the Goa Assembly is scheduled for December 11. The session is called specifically to discuss and ratify the women's quota bill."
   },
   {
     "rank": 7,
-    "category": "Sports",
-    "headline": "Goa U-23 Faces Chhattisgarh U-23 in Elite T20 Match",
-    "summary": "Goa Under-23s competed against Chhattisgarh Under-23s in Pune during the Men's U23 State A Trophy Elite T20 tournament."
+    "category": "Business",
+    "headline": "Patto Selected as Site for Proposed Unity Mall Project",
+    "summary": "The proposed Unity Mall project in Goa has moved forward with Patto chosen as its location. The move aims to boost trade and regional commercial activity."
   },
   {
     "rank": 8,
-    "category": "Sports",
-    "headline": "Goa to Host IPL 2027 Player Auction on Dec 16",
-    "summary": "A total of 282 players will go under the hammer during the upcoming IPL 2027 auction scheduled in Goa on December 16."
+    "category": "Business",
+    "headline": "Cabinet Clears Construction of Unity Mall at Patto",
+    "summary": "The Goa Cabinet has approved the construction of the Unity Mall at Patto. The decision enables further development steps for the flagship retail complex."
   },
   {
     "rank": 9,
-    "category": "Civic",
-    "headline": "High Court Fines Secretaries Over Delayed Affidavit",
-    "summary": "The Goa Bench of the Bombay High Court imposed a fine on government secretaries due to a delay in filing an affidavit regarding a Panaji tenancy dispute."
+    "category": "Business",
+    "headline": "Patto Land Transferred to Tourism Dept for Unity Mall",
+    "summary": "Goa's Cabinet has approved transferring land in Patto to the Tourism Department. The plot will be dedicated to setting up the state's Unity Mall project."
   },
   {
     "rank": 10,
-    "category": "Politics",
-    "headline": "Goa NCP (SP) State Chief and 20 Members Resign",
-    "summary": "Following developments in Maharashtra, the NCP (SP) state chief in Goa and 20 other members have resigned over issues related to delimitation."
+    "category": "Civic",
+    "headline": "HC Fines State Secretaries Over Delayed Affidavit in Tenancy Case",
+    "summary": "The High Court bench in Goa fined government secretaries for failing to submit an affidavit on time. The delay occurred during a Panaji tenancy dispute case."
   },
   {
     "rank": 11,
-    "category": "Politics",
-    "headline": "RGP Faction Opposes New Building Height Norms",
-    "summary": "The Manoj Parab-led Revolutionary Goans Party faction expressed strong opposition to proposed 300 FAR and 40-metre building height norms."
+    "category": "Tourism",
+    "headline": "CM Pramod Sawant Addresses Foreign Tourist Footfall Trends",
+    "summary": "Goa Chief Minister Pramod Sawant responded to queries regarding international visitor trends. He addressed concerns over lower foreign tourist turnouts in the state."
   },
   {
     "rank": 12,
-    "category": "Business",
-    "headline": "Vedanta Defends Ore Transport Operations in Goa",
-    "summary": "Vedanta has defended its iron ore transportation activities, claiming regulatory compliance and highlighting its positive impact on local livelihoods."
+    "category": "Sports",
+    "headline": "Goa U-23 Faces Chhattisgarh U-23 in State A Trophy T20",
+    "summary": "The Goa Under-23 cricket team played against Chhattisgarh Under-23 in Pune. The match was part of the Men's U23 State A Trophy Elite T20 tournament."
   },
   {
     "rank": 13,
-    "category": "Tourism",
-    "headline": "Decision on Second Home Commercial Use Expected by March",
-    "summary": "The Goa government will decide on the commercial use of second homes by March, while setting up a MICE Bureau by the end of December."
+    "category": "Business",
+    "headline": "Goa Emerging as Key Pharma Hub, Says Digambar Kamat",
+    "summary": "Former Chief Minister Digambar Kamat highlighted Goa's growing industrial sector. He stated that the state is rapidly establishing itself as a major pharmaceutical hub."
   },
   {
     "rank": 14,
-    "category": "Tourism",
-    "headline": "Goa Wins Award for AI Integration in Tourism and Heritage",
-    "summary": "Goa received an award for utilizing artificial intelligence to safeguard its cultural heritage and modernize its tourism sector."
+    "category": "General",
+    "headline": "Bishop Pinheiro Questions Balance Between Growth and Preservation",
+    "summary": "Bishop Pinheiro raised concerns about current development trends in Goa. He asked whether ongoing state initiatives are preserving the region or damaging it."
   },
   {
     "rank": 15,
-    "category": "Business",
-    "headline": "Moustache Group Expands Hotel Portfolio to Palolem",
-    "summary": "Moustache Group of Hotels has expanded its presence in Goa by adding a new property in Palolem to its hospitality portfolio."
+    "category": "Politics",
+    "headline": "Report Highlights Political Marginalization of Goa's Muslims",
+    "summary": "As political parties prepare for state elections, reports suggest Muslim representation remains low. The community continues to face limited political inclusion in Goa."
   },
   {
     "rank": 16,
-    "category": "Politics",
-    "headline": "Political Representation Concerns Raised for Goa’s Muslim Community",
-    "summary": "As Goa prepares for upcoming elections, concerns remain over the marginal political representation of the Muslim community in the state."
+    "category": "Business",
+    "headline": "Moustache Group Opens New Property in Palolem",
+    "summary": "Moustache Group of Hotels has expanded its footprint in Goa. The brand added a new resort location in Palolem to its hospitality portfolio."
   },
   {
     "rank": 17,
-    "category": "Civic",
-    "headline": "Benaulim Farmers and Taxi Operators Voice Livelihood Concerns",
-    "summary": "Local farmers and taxi operators in Benaulim have raised serious concerns regarding threats to their livelihoods."
+    "category": "General",
+    "headline": "Relocated Couple Compares Cost of Living Between Bengaluru and Goa",
+    "summary": "A couple who relocated from Bengaluru to Goa detailed their monthly expenses online. They shared insights on which living costs are lower or higher in Goa."
   },
   {
     "rank": 18,
-    "category": "Politics",
-    "headline": "Arvind Kejriwal to Join Anti-Inflation March in Goa",
-    "summary": "AAP leader Arvind Kejriwal is intensifying the party's election push in Goa by participating in a planned anti-inflation rally."
+    "category": "Tourism",
+    "headline": "Goa Wins Award for AI Integration in Tourism and Heritage",
+    "summary": "Goa has received an award for using artificial intelligence in the tourism sector. The initiative focuses on preserving cultural heritage while upgrading tourist services."
   },
   {
     "rank": 19,
-    "category": "General",
-    "headline": "Travel Feature Highlights Goa's Coastal Vibe",
-    "summary": "A special Rediff postcard feature offers glimpses into life, travel, and atmosphere across Goa."
+    "category": "Politics",
+    "headline": "NCP (SP) Resignations Hit Goa Over Delimitation Issue",
+    "summary": "The Goa unit of NCP (SP) faced major political fallout as its state chief and 20 members resigned. The leaders stepped down in protest over the delimitation bill."
   },
   {
     "rank": 20,
     "category": "General",
-    "headline": "EPFO Commissioners Complete Outbound Training in Goa",
-    "summary": "A five-day Leadership Management Development Programme outbound training for 28 senior EPFO Commissioners concluded in Goa."
+    "headline": "Feature Spotlights Culture and Daily Life Across Goa",
+    "summary": "A published feature offers insights into the local culture, lifestyle, and atmosphere of Goa. It highlights diverse perspectives from residents and visitors."
   },
   {
     "rank": 21,
-    "category": "Crime",
-    "headline": "Criminal Case Filed Against Bisleri Official in Goa",
-    "summary": "A criminal case has been registered against an official from Bisleri in Goa after bottled water samples failed quality testing."
+    "category": "Politics",
+    "headline": "CM Sawant Discusses BJP's Prospects Against Opposition Front",
+    "summary": "Chief Minister Pramod Sawant responded to questions regarding the upcoming elections. He discussed the BJP's electoral outlook if opposition parties unite."
   },
   {
     "rank": 22,
     "category": "Politics",
-    "headline": "Goa Assembly Session Rescheduled to December 11",
-    "summary": "The upcoming session of the Goa Legislative Assembly has been rescheduled and advanced to begin on December 11."
+    "headline": "CM Sawant Speaks on Balancing Economic Growth and Goa's Identity",
+    "summary": "In an interview, Chief Minister Pramod Sawant addressed state development strategies. He emphasized growing Goa's economy without sacrificing its unique identity."
   },
   {
     "rank": 23,
-    "category": "Crime",
-    "headline": "Suspected Gang Link Probed in Goa Casino Firing",
-    "summary": "Police suspect links to the Lawrence Bishnoi gang after shots were fired at a casino following an extortion demand of Rs 10 crore."
+    "category": "Politics",
+    "headline": "RGP Faction Demands Rollback of New Building Regulations",
+    "summary": "The Manoj Parab-led faction of the Revolutionary Goans Party demanded a complete withdrawal of recently introduced state building rules."
   },
   {
     "rank": 24,
-    "category": "Crime",
-    "headline": "Police Investigate Gunfire Outside Calangute Casino",
-    "summary": "Gunmen opened fire outside a casino in Goa, prompting police to investigate potential connections to the Lawrence Bishnoi gang."
+    "category": "Business",
+    "headline": "Royal Enfield Starts 'Flying Flea' Operations in Goa",
+    "summary": "Royal Enfield has launched operations for its 'Flying Flea' project in Goa. The move marks a expansion step for the motorcycling brand in the region."
   },
   {
     "rank": 25,
-    "category": "Crime",
-    "headline": "Five Arrested in North Goa Drug Raids",
-    "summary": "Police arrested five individuals and seized narcotics valued at Rs 7 lakh during three separate drug raids in North Goa."
+    "category": "General",
+    "headline": "'Goenchim Igorz' in Belagavi Commemorates 175 Years",
+    "summary": "The historic 'Goenchim Igorz' church in Belagavi marked its 175th anniversary. Special events were held to commemorate the milestone."
   },
   {
     "rank": 26,
-    "category": "General",
-    "headline": "Elderly Woman Killed in Bison Attack at Cotigao",
-    "summary": "An elderly woman died after being attacked by a wild bison in Cotigao."
+    "category": "Tourism",
+    "headline": "CM Proposes Visa on Arrival and QR-Code Taxis for Goa Tourism",
+    "summary": "Goa Chief Minister Pramod Sawant outlined proposals to boost local tourism. Key suggestions include offering visa on arrival and implementing QR-code taxi services."
   },
   {
     "rank": 27,
-    "category": "Civic",
-    "headline": "Smilekeepers Foundation Renovates Local School",
-    "summary": "The Smilekeepers Foundation successfully renovated a school facility to improve educational infrastructure for students."
+    "category": "Business",
+    "headline": "CM Sawant Addresses Impact of Second-Home Demand on Housing Prices",
+    "summary": "Chief Minister Pramod Sawant discussed the surge in Goa's real estate market driven by second-home buyers, addressing concerns over rising local property costs."
   },
   {
     "rank": 28,
-    "category": "Politics",
-    "headline": "Chief Minister Vows Strict Action in Calangute Shooting",
-    "summary": "Goa Chief Minister assured that strict action will be taken and no culprit involved in the Calangute shooting will be spared."
+    "category": "Civic",
+    "headline": "High Court Directs Removal of Illegal Hoardings by Dec 11",
+    "summary": "The High Court ordered Goa authorities to clear illegal hoardings across the state by December 11. The court expressed dissatisfaction over delayed enforcement."
   },
   {
     "rank": 29,
-    "category": "Tourism",
-    "headline": "Indian Railways Revises Bengaluru-Madgaon Vande Bharat Timings",
-    "summary": "Indian Railways has updated the timetable for the Bengaluru-Madgaon Vande Bharat Express to assist Goa-bound travelers."
+    "category": "Civic",
+    "headline": "Schools Warn of Shut Down Over Election Duty Staff Assignments",
+    "summary": "Educational institutions in Goa warned they might close due to election duty assignments. School management expressed concern over large staff deployments for poll work."
   },
   {
     "rank": 30,
-    "category": "Crime",
-    "headline": "Gang Account Claims Responsibility for Casino Firing",
-    "summary": "A social media account linked to the Lawrence Bishnoi gang has claimed responsibility for the firing incident outside a Calangute casino."
+    "category": "General",
+    "headline": "CM Pramod Sawant Interacts with Youth at PACT Dialogue",
+    "summary": "Chief Minister Pramod Sawant met with 100 young Goan participants during an event held by the PACT Foundation to discuss regional youth perspectives."
   },
   {
     "rank": 31,
-    "category": "Civic",
-    "headline": "PIL Demands High Court Probe into Coastal Clubs",
-    "summary": "A Public Interest Litigation has been filed in court seeking a High Court-monitored investigation into 54 coastal nightclubs and beach clubs in Goa."
+    "category": "Politics",
+    "headline": "Christian Groups Protest in Belagavi Against Anti-Conversion Law",
+    "summary": "Demonstrators gathered in Belagavi to demand the repeal of the anti-conversion law. Members of the Christian community led the protest march."
   },
   {
     "rank": 32,
-    "category": "Civic",
-    "headline": "SGPDA Market Committee Report Delayed by Three Months",
-    "summary": "Three months after its formation, the SGPDA market committee has not yet submitted its comprehensive assessment report."
+    "category": "General",
+    "headline": "World AIDS Day Marked with Canacona Health Camp",
+    "summary": "A free health check-up camp was organized in Canacona to observe World AIDS Day. The initiative offered medical checkups and public awareness sessions."
   },
   {
     "rank": 33,
-    "category": "Crime",
-    "headline": "Three Foreign Nationals Arrested with Drugs in Tuem",
-    "summary": "Goa Police arrested three Nigerian nationals in Tuem after seizing illicit drugs valued at Rs 4.9 lakh."
+    "category": "Politics",
+    "headline": "Congress Raises Concerns Over Goa Law and Order",
+    "summary": "The Congress party criticized state authorities regarding public safety in Goa. Party leaders claimed law enforcement has failed to curb armed individuals."
   },
   {
     "rank": 34,
-    "category": "Crime",
-    "headline": "Gang Issues Warning After Firing Outside Goa Casino",
-    "summary": "The Lawrence Bishnoi gang claimed responsibility for shooting outside a Calangute casino and issued warnings to local business owners."
+    "category": "Civic",
+    "headline": "Benaulim Farmers and Taxi Operators Voice Livelihood Concerns",
+    "summary": "Farmers and taxi operators in Benaulim held a meeting to address threats to their incomes. The groups called for government support to safeguard local occupations."
   },
   {
     "rank": 35,
-    "category": "Sports",
-    "headline": "Goa Defeated by Four Runs Against Chhattisgarh",
-    "summary": "Goa suffered a narrow four-run defeat against Chhattisgarh in a closely contested cricket match."
+    "category": "Politics",
+    "headline": "RGP Faction Opposes Increased Building Heights and FAR Limits",
+    "summary": "The Manoj Parab-led RGP faction voiced strong opposition against proposed construction norms. They are objecting to 300 FAR and 40-metre building height limits."
   },
   {
     "rank": 36,
     "category": "Civic",
-    "headline": "Fire Destroys Official Files at PWD Altinho Office",
-    "summary": "A fire broke out at the Public Works Department office in Altinho, damaging important official files and documents."
+    "headline": "Agonda Chapel Secures Relief from GCZMA in CRZ Case",
+    "summary": "The Goa Coastal Zone Management Authority granted regulatory relief to an Agonda chapel. The decision resolves an ongoing Coastal Regulation Zone violation matter."
   },
   {
     "rank": 37,
-    "category": "Civic",
-    "headline": "Cuncolim Memorial Park to Receive Rs 1.07 Crore Upgrade",
-    "summary": "The freedom fighters’ memorial park in Cuncolim is set to undergo renovation works worth Rs 1.07 crore."
+    "category": "Politics",
+    "headline": "MLA Ferreira Claims No Law and Order Progress Under Ruling Party",
+    "summary": "Opposition MLA Aldona Ferreira criticized the state government's performance on security. He asserted that law and order will not improve under current leadership."
   },
   {
     "rank": 38,
-    "category": "Politics",
-    "headline": "Poriem Election Manifesto to Prioritize Youth Issues",
-    "summary": "The upcoming election manifesto for the Poriem constituency will focus primarily on addressing the aspirations and demands of young people."
+    "category": "Crime",
+    "headline": "Extortion Demand Caused Calangute Casino Firing, Claims Leader",
+    "summary": "Political leader Girish Chodankar alleged that a Rs 10 crore extortion demand triggered a recent shooting outside a Calangute casino."
   },
   {
     "rank": 39,
     "category": "Crime",
-    "headline": "Search Launched for Bike-Borne Shooters in Calangute",
-    "summary": "Authorities launched a manhunt to capture bike-borne attackers who opened fire outside a casino located in Calangute."
+    "headline": "Gang-Linked Account Claims Responsibility for Calangute Firing",
+    "summary": "A social media post linked to the Lawrence Bishnoi gang claimed responsibility for firing shots outside a casino in Calangute."
   },
   {
     "rank": 40,
-    "category": "Civic",
-    "headline": "Korgao Village Joins Movement Restricting Land Sales",
-    "summary": "Korgao village in Pernem has joined a growing civic movement opposing the sale of ancestral land to non-locals."
+    "category": "General",
+    "headline": "Elderly Woman Dies Following Bison Attack in Cotigao",
+    "summary": "An elderly woman passed away after being attacked by a wild bison in Cotigao. Local authorities were alerted to the wildlife encounter."
   },
   {
     "rank": 41,
-    "category": "Crime",
-    "headline": "Masked Gunmen Open Fire Outside Calangute Casino",
-    "summary": "Masked men riding a motorcycle opened fire outside a casino in Calangute before fleeing the scene."
+    "category": "Civic",
+    "headline": "Smilekeepers Foundation Renovates Local School Building",
+    "summary": "The Smilekeepers Foundation completed a renovation project at a local school in Goa to improve educational facilities for children."
   },
   {
     "rank": 42,
-    "category": "General",
-    "headline": "Couple Shares Cost of Living Insights After Moving to Goa",
-    "summary": "A Bengaluru couple shared their experience comparing living expenses in Goa versus Bengaluru after recently relocating."
+    "category": "Crime",
+    "headline": "CM Assures Strict Action Against Calangute Shooting Suspects",
+    "summary": "Chief Minister Pramod Sawant stated that perpetrators of the Calangute casino shooting will be caught. He assured strict action against those involved."
   },
   {
     "rank": 43,
-    "category": "Civic",
-    "headline": "Centre Grants Rs 145 Crore for Goa Highway Repairs",
-    "summary": "The Central government has sanctioned Rs 145 crore towards highway development and infrastructure repairs across Goa."
+    "category": "Politics",
+    "headline": "Jose Philip D'Souza Leads Resignations from Goa NCP-SP",
+    "summary": "Leader Jose Philip D'Souza headed a wave of resignations from the Goa NCP-SP. The move was triggered by disagreements over the state delimitation bill."
   },
   {
     "rank": 44,
     "category": "Crime",
-    "headline": "Six Arrested for Call Centre Fraud in Moira",
-    "summary": "Police busted an illegal call centre operating in Moira, arresting six persons and seizing digital equipment used in fraudulent activities."
+    "headline": "PIL Demands High Court Probe into Coastal Nightclubs",
+    "summary": "A Public Interest Litigation was filed in the High Court seeking a monitored probe into 54 coastal nightclubs and beach venues in Goa."
   },
   {
     "rank": 45,
-    "category": "General",
-    "headline": "Health Experts Highlight Primary Cause of HIV Spread in Goa",
-    "summary": "Medical experts in Goa emphasized that unprotected sex remains the key driver behind the spread of HIV cases in the state."
+    "category": "Crime",
+    "headline": "Five Arrested and Rs 7 Lakh Drugs Seized in North Goa Raids",
+    "summary": "North Goa police conducted three separate anti-narcotics raids, arresting five suspects. Officers seized illegal drugs valued at Rs 7 lakh during the operation."
   },
   {
     "rank": 46,
-    "category": "General",
-    "headline": "Konkani Fortnightly ‘Gõycho Foler’ Officially Released",
-    "summary": "A new Konkani language fortnightly publication titled ‘Gõycho Foler’ was officially released by the Cardinal."
+    "category": "Politics",
+    "headline": "Congress Slams Ruling Party Following Calangute Casino Firing",
+    "summary": "The Congress party launched a political attack on the ruling BJP after a shooting near a casino in Calangute raised safety concerns."
   },
   {
     "rank": 47,
-    "category": "Tourism",
-    "headline": "Akasa Air Launches New Flights Connecting Chandigarh to Goa",
-    "summary": "Akasa Air has expanded its network by launching new flight services connecting Chandigarh with Goa and Bengaluru."
+    "category": "Sports",
+    "headline": "Goa Edged Out by Four Runs Against Chhattisgarh in Cricket T20",
+    "summary": "Goa's cricket team suffered a narrow defeat against Chhattisgarh, losing by four runs in a closely contested match."
   },
   {
     "rank": 48,
-    "category": "Politics",
-    "headline": "GFP Demands DA Revision and Arrears for Goa Dairy Staff",
-    "summary": "The Goa Forward Party has urged authorities to immediately revise dearness allowance and clear pending arrears for Goa Dairy employees."
+    "category": "General",
+    "headline": "Relocated Couple Compares Living Costs in Goa and Bengaluru",
+    "summary": "A couple who moved to Goa from Bengaluru outlined their household budget differences, revealing what is cheaper and more expensive in their new location."
   },
   {
     "rank": 49,
     "category": "Politics",
-    "headline": "Chief Minister Extends Greetings on St Francis Xavier Feast",
-    "summary": "Chief Minister extended warm wishes of peace and prosperity to Goans on the occasion of the feast of St Francis Xavier."
+    "headline": "Korgao Village Passes Motion Against Land Sales to Outsiders",
+    "summary": "Residents of Korgao in Pernem joined a regional movement opposing land sales to non-locals to protect community identity."
   },
   {
     "rank": 50,
-    "category": "Business",
-    "headline": "Income Tax Department Opens Taxpayers Hub in Goa",
-    "summary": "The Income Tax Department has opened a dedicated taxpayers hub in Goa aimed at improving public outreach and assistance."
+    "category": "Civic",
+    "headline": "Fire at PWD Altinho Office Destroys Files",
+    "summary": "A fire broke out at the Public Works Department office in Altinho. The incident resulted in the loss of several official records and files."
   }
 ]
