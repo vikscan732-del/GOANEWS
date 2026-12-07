@@ -2,61 +2,301 @@
   {
     "rank": 1,
     "category": "Crime",
-    "headline": "French Teen Raped in Goa",
-    "summary": "A 14-year-old French girl was allegedly raped by a hotel worker at Palolem beach in Goa, leading to an arrest and a zero FIR registered in Mangaluru."
+    "headline": "Hotel Worker Arrested for Assaulting French Minor",
+    "summary": "Police registered a case after a 14-year-old French tourist was allegedly raped by hotel staff in Goa."
   },
   {
     "rank": 2,
-    "category": "Business",
-    "headline": "Nikhil Kamath Abandons Startup City",
-    "summary": "Nikhil Kamath revealed that he had to abandon plans to build a startup city near the Goa-Maharashtra border after facing numerous issues."
+    "category": "Crime",
+    "headline": "Zero FIR Filed in Mangaluru over Goa Assault",
+    "summary": "A zero FIR was registered in Mangaluru following the alleged sexual assault of a minor French tourist by a hotel worker in Goa."
   },
   {
     "rank": 3,
-    "category": "Politics",
-    "headline": "AAP Unveils Four Guarantees in Goa",
-    "summary": "Arvind Kejriwal and the AAP launched a campaign targeting inflation in Goa, promising monthly savings of ₹15,000 per family through four new guarantees."
+    "category": "Crime",
+    "headline": "Goa Police Investigate Rape of French Teen",
+    "summary": "Goa police have initiated an investigation into the alleged rape of a 14-year-old French girl by a hotel waiter in Goa."
   },
   {
     "rank": 4,
     "category": "Crime",
-    "headline": "Nightclub Fire Safety Crisis in Goa",
-    "summary": "A survivor recounted losing his colleagues in a Goa nightclub fire after stepping out to use the washroom, as a probe report into the tragedy remains under wraps a year later."
+    "headline": "Bicholim Deputy Collector Dies in Pali Road Crash",
+    "summary": "Bicholim Deputy Collector Shubham Naik died in a road accident in Pali. Police registered an FIR against the government driver involved."
   },
   {
     "rank": 5,
-    "category": "Politics",
-    "headline": "Goa Police Transfers Ahead of Elections",
-    "summary": "Authorities have transferred 73 police sub-inspectors in Goa in preparation for the upcoming 2027 Assembly elections."
+    "category": "General",
+    "headline": "Deputy Collector Shubham Naik Passes Away in Accident",
+    "summary": "Shubham Naik, the Deputy Collector of North Goa's Bicholim taluka, lost his life in a tragic road accident."
   },
   {
     "rank": 6,
-    "category": "Tourism",
-    "headline": "Goa Tourism Pitch Emphasizes QR Taxis",
-    "summary": "Goa Chief Minister Pramod Sawant discussed new tourism initiatives, including visa on arrival and QR-code taxis, during a media interview."
+    "category": "Crime",
+    "headline": "Driver Booked Following Fatal Crash of Deputy Collector",
+    "summary": "An FIR was filed against a government driver after a road accident resulted in the death of Bicholim's deputy collector."
   },
   {
     "rank": 7,
-    "category": "Civic",
-    "headline": "High Court Fines Secretaries Over Delay",
-    "summary": "The Goa Bench of the Bombay High Court levied a fine on secretaries due to a delay in filing affidavits for an ongoing Panaji tenancy dispute."
+    "category": "Sports",
+    "headline": "Tendulkar and Goa CM Attend ISPL Launch",
+    "summary": "Cricket icon Sachin Tendulkar and Goa Chief Minister Pramod Sawant attended the opening ceremony of the Indian Street Premier League in Goa."
   },
   {
     "rank": 8,
-    "category": "Civic",
-    "headline": "High Court Orders Removal of Hoardings",
-    "summary": "The High Court slammed authorities over illegal hoardings and ordered their complete removal by December 11, threatening contempt action."
+    "category": "Sports",
+    "headline": "ISPL Season 4 Launches with Star-Studded Ceremony",
+    "summary": "The fourth season of the Indian Street Premier League kicked off in Goa featuring a carnival-themed opening event with top stars."
   },
   {
     "rank": 9,
-    "category": "Crime",
-    "headline": "Fatal Accidents Claim Lives in Goa",
-    "summary": "Separate tragic incidents resulted in the deaths of a Bicholim Deputy Collector in a Pali accident and a Russian national in an Arambol two-wheeler collision."
+    "category": "Sports",
+    "headline": "Goa Hosts Opening Event for Indian Street Premier League",
+    "summary": "Goa served as the host location for the grand opening ceremony of the Indian Street Premier League."
   },
   {
     "rank": 10,
     "category": "Business",
-    "headline": "CISF Recovers Lost iPhone at Airport",
-    "summary": "CISF personnel at the Goa airport successfully helped a passenger recover an iPhone left behind in a taxi just before their flight."
+    "headline": "Entrepreneur Drops Plans for Goa Startup City",
+    "summary": "Entrepreneur Nikhil Kamath revealed he abandoned his plan to build a startup city along the Goa-Maharashtra border due to operational challenges."
+  },
+  {
+    "rank": 11,
+    "category": "Business",
+    "headline": "Nikhil Kamath Explains Scrapped Goa City Project",
+    "summary": "Businessman Nikhil Kamath stated that he faced numerous difficulties that led him to drop plans for establishing a startup hub near Goa."
+  },
+  {
+    "rank": 12,
+    "category": "Business",
+    "headline": "Silicon Valley-Style Startup City Project Shelved Near Goa",
+    "summary": "A proposal by Nikhil Kamath to build a tech-focused startup city near Goa failed to move forward due to multiple obstacles."
+  },
+  {
+    "rank": 13,
+    "category": "Politics",
+    "headline": "Kejriwal Promises Monthly Savings for Goa Families",
+    "summary": "AAP leader Arvind Kejriwal pledged to help families in Goa save ₹15,000 monthly through key welfare guarantees."
+  },
+  {
+    "rank": 14,
+    "category": "Politics",
+    "headline": "AAP Unveils Four Pre-Election Guarantees in Goa",
+    "summary": "The Aam Aadmi Party made inflation a key focus in Goa by introducing four promises aimed at reducing household costs."
+  },
+  {
+    "rank": 15,
+    "category": "Politics",
+    "headline": "Arvind Kejriwal Announces Savings Scheme for Goa Residents",
+    "summary": "Arvind Kejriwal announced four state promises designed to deliver monthly savings of ₹15,000 per family in Goa."
+  },
+  {
+    "rank": 16,
+    "category": "Sports",
+    "headline": "Goa CM Shares Pitch with Sachin Tendulkar",
+    "summary": "Goa Chief Minister Pramod Sawant joined cricket legend Sachin Tendulkar on the field during the launch of ISPL Season 4."
+  },
+  {
+    "rank": 17,
+    "category": "Politics",
+    "headline": "Activists Demand Official Status for Marathi Language",
+    "summary": "Language campaigners warned the government of potential election fallout if Marathi is not given official language status."
+  },
+  {
+    "rank": 18,
+    "category": "Business",
+    "headline": "Couple Compares Living Costs Between Bengaluru and Goa",
+    "summary": "A couple shared a detailed breakdown comparing expenses such as rent, groceries, petrol, and domestic help between Bengaluru and Goa."
+  },
+  {
+    "rank": 19,
+    "category": "General",
+    "headline": "Survivor Recalls Fatal Goa Nightclub Fire",
+    "summary": "A worker recounted stepping out to use the restroom shortly before a nightclub fire in Goa claimed the lives of all his colleagues."
+  },
+  {
+    "rank": 20,
+    "category": "General",
+    "headline": "Konkani Prime News Round-up Released",
+    "summary": "Prudent Media Goa released its daily Konkani news bulletin covering regional developments."
+  },
+  {
+    "rank": 21,
+    "category": "Tourism",
+    "headline": "Travel Guide Highlights Goa's Historic UNESCO Churches",
+    "summary": "A new travel feature outlines key UNESCO World Heritage-listed churches for visitors planning a trip to Goa."
+  },
+  {
+    "rank": 22,
+    "category": "Politics",
+    "headline": "Major Police Transfer Ahead of 2027 Goa Elections",
+    "summary": "Authorities transferred 73 police sub-inspectors across the state in preparation for the upcoming 2027 Goa Assembly polls."
+  },
+  {
+    "rank": 23,
+    "category": "Civic",
+    "headline": "Tourist Documenting Garbage in Goa Draws Local Attention",
+    "summary": "A foreign tourist taking photos of waste in Goa sparked viral online reactions regarding cleanliness awareness."
+  },
+  {
+    "rank": 24,
+    "category": "Tourism",
+    "headline": "Traveler Compares Holiday Costs in Goa and Sri Lanka",
+    "summary": "A traveler shared a cost breakdown contrasting high luxury villa prices in Goa against significantly cheaper accommodation options in Sri Lanka."
+  },
+  {
+    "rank": 25,
+    "category": "Civic",
+    "headline": "CISF Helps Tourist Recover Forgotten iPhone at Airport",
+    "summary": "CISF personnel at Goa airport assisted a passenger in retrieving an iPhone left behind inside a taxi before their flight."
+  },
+  {
+    "rank": 26,
+    "category": "Crime",
+    "headline": "Goa Police Take Over French Tourist Assault Probe",
+    "summary": "Goa Police have taken over the investigation into the alleged sexual assault of a minor French national during her trip to the state."
+  },
+  {
+    "rank": 27,
+    "category": "Crime",
+    "headline": "Hotel Staffer Arrested for Assaulting Minor French Tourist",
+    "summary": "Police arrested a hotel employee accused of sexually assaulting a 14-year-old French girl twice in South Goa."
+  },
+  {
+    "rank": 28,
+    "category": "Crime",
+    "headline": "Zero FIR Logged in Mangaluru After Goa Assault Report",
+    "summary": "A zero FIR was lodged in Mangaluru following allegations by a French teenager that she was assaulted in Goa."
+  },
+  {
+    "rank": 29,
+    "category": "Crime",
+    "headline": "Hotel Worker Accused of Assaulting Tourist on Goa Beach",
+    "summary": "A hotel worker faces investigation after a 14-year-old French girl reported being assaulted twice near a beach in Goa."
+  },
+  {
+    "rank": 30,
+    "category": "Tourism",
+    "headline": "Passengers Experience 13-Hour Vande Bharat Ride to Goa",
+    "summary": "Travelers detailed their journey aboard the 13-hour Bengaluru to Goa Vande Bharat train, highlighting scenic Western Ghats views and onboard services."
+  },
+  {
+    "rank": 31,
+    "category": "Tourism",
+    "headline": "Goa Tourism Launches 'Plus One Economy' Strategy",
+    "summary": "Goa Tourism introduced its 'Plus One Economy' initiative to encourage tourists to extend their stay and support the local economy."
+  },
+  {
+    "rank": 32,
+    "category": "Civic",
+    "headline": "CISF Recovers Lost Phone for Airport Passenger",
+    "summary": "CISF security personnel helped a traveler recover an iPhone left inside a taxi prior to departing from Goa Airport."
+  },
+  {
+    "rank": 33,
+    "category": "Crime",
+    "headline": "Arrest Made in Palolem Beach Minor Assault Case",
+    "summary": "A hotel worker was taken into custody for allegedly assaulting a 14-year-old French girl near Palolem beach."
+  },
+  {
+    "rank": 34,
+    "category": "Crime",
+    "headline": "Suspect Detained in French Teenager Assault Investigation",
+    "summary": "Goa authorities arrested a suspect in connection with the alleged sexual assault of a teenage tourist from France."
+  },
+  {
+    "rank": 35,
+    "category": "Civic",
+    "headline": "Investigation Demanded Over Anjuna Land Encroachment",
+    "summary": "Local stakeholders have called for an inquiry into the alleged illegal encroachment of 5,000 square meters of land in Anjuna."
+  },
+  {
+    "rank": 36,
+    "category": "Sports",
+    "headline": "Goa Guardians Secure Straight-Set Win in PVL 2026",
+    "summary": "Goa Guardians and Bengaluru Torpedoes claimed dominant straight-set victories in their Prime Volleyball League fixtures."
+  },
+  {
+    "rank": 37,
+    "category": "Crime",
+    "headline": "Mangaluru Police Register Zero FIR in Goa Assault Case",
+    "summary": "Police in Mangaluru filed a zero FIR after a French minor reported being sexually assaulted by hotel staff in Goa."
+  },
+  {
+    "rank": 38,
+    "category": "Crime",
+    "headline": "Hotel Worker Accused in Goa Teen Assault Case",
+    "summary": "A hotel employee in Goa has been accused of raping a teenage French tourist, prompting police action."
+  },
+  {
+    "rank": 39,
+    "category": "Politics",
+    "headline": "UTAA Warns of Agitation Over Scheduled Tribe Quota Delay",
+    "summary": "The United Tribal Associations Alliance (UTAA) threatened a non-cooperation movement over continued delays in granting ST reservation benefits."
+  },
+  {
+    "rank": 40,
+    "category": "Crime",
+    "headline": "Zero FIR Filed Following Alleged Goa Beach Assault",
+    "summary": "A zero FIR was registered after a minor French tourist reported an assault by a hotel worker in Goa."
+  },
+  {
+    "rank": 41,
+    "category": "Politics",
+    "headline": "Siolim Protest Demands Repeal of Section 39A",
+    "summary": "MLA Viresh Borkar led a foot march in Siolim calling for the complete repeal of Section 39A."
+  },
+  {
+    "rank": 42,
+    "category": "Civic",
+    "headline": "CNG Pipeline Fire Causes Panic in Zuarinagar",
+    "summary": "A fire broke out along a CNG pipeline in Zuarinagar, creating brief panic among nearby residents before being controlled."
+  },
+  {
+    "rank": 43,
+    "category": "Politics",
+    "headline": "Police Complaint Filed Over Misuse of Party Identity",
+    "summary": "Revolutionary Goans Party chief Manoj Parab filed a police complaint against MLA Viresh Borkar over alleged unauthorized use of party branding."
+  },
+  {
+    "rank": 44,
+    "category": "Civic",
+    "headline": "Request Submitted to Restore Old Hospicio Land to Church",
+    "summary": "Demands have been raised urging authorities to hand over and restore the land of the Old Hospicio back to the Church."
+  },
+  {
+    "rank": 45,
+    "category": "Civic",
+    "headline": "New Road Planned to Ease Traffic near Manovikas School",
+    "summary": "Authorities are setting up a dedicated access road to reduce daily traffic congestion near Manovikas School."
+  },
+  {
+    "rank": 46,
+    "category": "Politics",
+    "headline": "Union Minister Comments on Digambar Kamat's 2005 Exit",
+    "summary": "A Union Minister addressed Digambar Kamat's historic departure from the BJP back in 2005 during a recent address."
+  },
+  {
+    "rank": 47,
+    "category": "Tourism",
+    "headline": "Goa CM Announces Visa-on-Arrival and Digital Taxi Upgrades",
+    "summary": "Chief Minister Pramod Sawant outlined new tourism initiatives including visa-on-arrival facilities and QR-code-enabled taxis."
+  },
+  {
+    "rank": 48,
+    "category": "Politics",
+    "headline": "Sattari Residents Demand Ancestral Land Ownership Rights",
+    "summary": "Local residents in Sattari are demanding full legal land title and ownership rights for their ancestral properties."
+  },
+  {
+    "rank": 49,
+    "category": "Crime",
+    "headline": "Probe Underway into Reported Sexual Assault of French Minor",
+    "summary": "Authorities are investigating the alleged sexual assault of a French teenager by a hotel employee in Goa following a zero FIR."
+  },
+  {
+    "rank": 50,
+    "category": "Civic",
+    "headline": "Nightclub Fire Report Unreleased One Year After Tragedy",
+    "summary": "One year after a devastating fire claimed 25 lives at a Goa nightclub, the official investigation report remains unreleased."
   }
 ]
