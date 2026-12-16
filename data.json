@@ -1,10 +1,549 @@
 [
   {
+    "id": "FPoj46vX1PY",
+    "title": "PRESS CONFERENCE BY MINISTER FOR FISHERIES NILKANTH HALARNKAR | 16/12/2026 | 🔴GNH_LIVE",
+    "published": "2026-12-16T20:20:00+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=FPoj46vX1PY"
+  },
+  {
+    "id": "d-S2Ft2mHfk",
+    "title": "HIGH COURT MOVE OVER ILLEGAL HOARDINGS GLEN FERNANDES ISSUES WARNING",
+    "published": "2026-12-16T17:38:49+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=d-S2Ft2mHfk"
+  },
+  {
+    "id": "6_LG4mTvig4",
+    "title": "AAP’S MHARGAI MUKTI YATRA DRAWS LARGE CROWD IN BICHOLIM; INFLATION DOMINATES PUBLIC MEETIN",
+    "published": "2026-12-16T16:41:21+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=6_LG4mTvig4"
+  },
+  {
+    "id": "9_L0TFe_TV0",
+    "title": "RAHUL GANDHI TO VISIT GOA ON DECEMBER 19 FOR ‘CHHATRON KI GOONJ’ CONGRESS ALLEGES PERMISSION HURDLES",
+    "published": "2026-12-16T16:39:12+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=9_L0TFe_TV0"
+  },
+  {
+    "id": "Bg7rNEQ7KMg",
+    "title": "TOP25 BULLETIN | 16-12-2026 | GOA NEWS | GOA LATEST UPDATES | GOMANTAK TV",
+    "published": "2026-12-16T16:15:11+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=Bg7rNEQ7KMg"
+  },
+  {
+    "id": "MfploBJHWRE",
+    "title": "BJP Leader Amog Arlekar Hits Back at K.C. Venugopal, Asks Him to Study Goa’s Political History",
+    "published": "2026-12-16T16:00:21+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=MfploBJHWRE"
+  },
+  {
+    "id": "UGK5-L2Upeo",
+    "title": "GOMANTAK PRIME TIME BULLETIN | 16-12--2026 | GOA NEWS | GOA LATEST UPDATES | GOMANTAK TV",
+    "published": "2026-12-16T16:00:09+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=UGK5-L2Upeo"
+  },
+  {
+    "id": "j7X0lnz_Q5M",
+    "title": "SARASWAT VIDYALAYA MAPUSA WINS SATISH TIMBLO TROPHY U-16 CRICKET TOURNAMENT",
+    "published": "2026-12-16T15:56:21+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=j7X0lnz_Q5M"
+  },
+  {
+    "id": "JDwxFerVWj0",
+    "title": "BJP leader Laxmikant Parsekar Reacts to Dayanand Sopte’s Viral Video",
+    "published": "2026-12-16T15:56:03+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=JDwxFerVWj0"
+  },
+  {
+    "id": "yc1wPVRBtak",
+    "title": "BJP Goa Spokesperson Siddesh Naik Admits Some Development Works in Cumbharjua Remain Incomplete",
+    "published": "2026-12-16T15:49:46+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=yc1wPVRBtak"
+  },
+  {
+    "id": "1VAd9ntOEiI",
+    "title": "Minister Vishwajit Rane Says BJP United, Confident of Retaining Power in 2027",
+    "published": "2026-12-16T15:45:27+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=1VAd9ntOEiI"
+  },
+  {
+    "id": "czKydlfMCZw",
+    "title": "Canacona Accident - Another Accident at Canacona Bypass Raises Serious Road Safety Concerns",
+    "published": "2026-12-16T15:43:19+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=czKydlfMCZw"
+  },
+  {
+    "id": "c3U3DvtpNTQ",
+    "title": "BJP MEETING FOCUSED ON 2027 ASSEMBLY ELECTION STRATEGY : MLA GOVIND GAUDE",
+    "published": "2026-12-16T15:41:24+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=c3U3DvtpNTQ"
+  },
+  {
+    "id": "YnWiOKYpK2M",
+    "title": "North Goa Police intensify war in drugs | Gomantak TV",
+    "published": "2026-12-16T15:38:09+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=YnWiOKYpK2M"
+  },
+  {
+    "id": "XoiFeEgtIm0",
+    "title": "BJP Meeting Focused on 2027 Assembly Election Strategy : MLA Krishna Daji Salkar",
+    "published": "2026-12-16T15:36:40+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=XoiFeEgtIm0"
+  },
+  {
+    "id": "V3tsgouQibw",
+    "title": "BJP Focuses on Election Preparations, Constituency Development Ahead of 2027 Polls: Phal Dessai",
+    "published": "2026-12-16T15:30:31+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=V3tsgouQibw"
+  },
+  {
+    "id": "65RM11DbOco",
+    "title": "GOA365 NEW NOW || 16TH DEC 2026",
+    "published": "2026-12-16T15:30:08+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=65RM11DbOco"
+  },
+  {
+    "id": "XlXeG_4DeOY",
+    "title": "EXCLUSIVE INTERVIEW |  “I Am Nobody’s Puppet!” | Dr.  Deviya Rane",
+    "published": "2026-12-16T15:30:08+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=XlXeG_4DeOY"
+  },
+  {
+    "id": "J_b11cvD71k",
+    "title": "Day 2 | Serendipity Arts Festival 2026 | Prudent | 161226",
+    "published": "2026-12-16T15:30:06+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=J_b11cvD71k"
+  },
+  {
+    "id": "vqaXdqktRBg",
+    "title": "ST Reservation in Goa: Committee Member Expects Positive High Court Order by December 23",
+    "published": "2026-12-16T15:28:34+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=vqaXdqktRBg"
+  },
+  {
+    "id": "kfJXwYzCS_0",
+    "title": "BJP to Contest 2027 Goa Polls with Alliance Partners : CM Sawant",
+    "published": "2026-12-16T15:25:07+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=kfJXwYzCS_0"
+  },
+  {
+    "id": "3MVVJ2ziB50",
+    "title": "BJP Yet to Discuss Ticket Distribution; Candidates to Be Selected Based on Survey: Babush Monserrate",
+    "published": "2026-12-16T15:18:28+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=3MVVJ2ziB50"
+  },
+  {
+    "id": "q3PpMYz3oqA",
+    "title": "Sankhali News - Community Farming Hits Roadblock In Virdi-Sanquelim | Gomantak TV",
+    "published": "2026-12-16T15:06:57+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=q3PpMYz3oqA"
+  },
+  {
+    "id": "7dAJDPKbsss",
+    "title": "Former Goa Dy CM Babu Kavlekar Elected VP of International and Asian Sepak Takraw Federations",
+    "published": "2026-12-16T15:02:27+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=7dAJDPKbsss"
+  },
+  {
+    "id": "c-8JyC-lbTc",
+    "title": "Act Against Drug Trade Or Face Protest: Goa Forward | Gomantak TV",
+    "published": "2026-12-16T15:00:19+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=c-8JyC-lbTc"
+  },
+  {
+    "id": "EqjJBH7qtZs",
+    "title": "Tuzo Hat Mhojea Khandar | Roseferns | Chit Chat Tiatr | Ep. 37 | Prudent | 161226",
+    "published": "2026-12-16T15:00:11+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=EqjJBH7qtZs"
+  },
+  {
+    "id": "LoHrHmaFj64",
+    "title": "GOA365 KONKANI KHOBRO || 16TH DEC 2026",
+    "published": "2026-12-16T15:00:10+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=LoHrHmaFj64"
+  },
+  {
+    "id": "hxe5sB9UoC8",
+    "title": "VASCO MAMLATDAR OFFICE UNDER FIRE RESIDENT ALLEGES YEARS-LONG FILE DELAY",
+    "published": "2026-12-16T14:58:36+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=hxe5sB9UoC8"
+  },
+  {
+    "id": "ZUvhLRte9DY",
+    "title": "Gates Block Access to Farmlands in Karapur & Virdi; Farmers Seek Intervention",
+    "published": "2026-12-16T14:55:52+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=ZUvhLRte9DY"
+  },
+  {
+    "id": "w7z8XTBfD-g",
+    "title": "Mayem Mla Premendra Shet Inaugurated The Kadamba Bus Service Via Karapur-Sarvan | Gomantak TV",
+    "published": "2026-12-16T14:52:46+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=w7z8XTBfD-g"
+  },
+  {
+    "id": "TtM_AAwuNsY",
+    "title": "Vinay Tendulkar Ready to Contest Sanguem if BJP Gives Ticket, Says G6 United",
+    "published": "2026-12-16T14:50:01+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=TtM_AAwuNsY"
+  },
+  {
+    "id": "hWA88dd5usI",
+    "title": "Margao News - Margao Citizens Demand More Police Patrolling | Gomantak TV",
+    "published": "2026-12-16T14:48:56+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=hWA88dd5usI"
+  },
+  {
+    "id": "tXZr7S4q7vE",
+    "title": "Headlines at 8pm",
+    "published": "2026-12-16T14:42:35+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=tXZr7S4q7vE"
+  },
+  {
+    "id": "FszIJD0PWGE",
+    "title": "Manifesto Discussions Held, Final Points Await Next Meeting: Mauvin Godinho",
+    "published": "2026-12-16T14:40:34+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=FszIJD0PWGE"
+  },
+  {
+    "id": "og2f_xEKFBA",
+    "title": "High Court Reserves Verdict On Goa ST Political Reservation Act",
+    "published": "2026-12-16T14:35:46+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=og2f_xEKFBA"
+  },
+  {
+    "id": "P4jcBCh3Xqc",
+    "title": "UNVEILING A NEW VASCO TO YOU | Ft. Daji (Krishna) Salkar | GNH OG | 16/12/2026",
+    "published": "2026-12-16T14:30:06+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=P4jcBCh3Xqc"
+  },
+  {
+    "id": "4CTJg8G3IA8",
+    "title": "‘No Defections Needed This Time’: BJP Targets 51% Vote Share, 28+ Seats in Goa",
+    "published": "2026-12-16T14:27:55+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=4CTJg8G3IA8"
+  },
+  {
+    "id": "OJVfTSufidI",
+    "title": "BJP Targets 51% Vote Share, 28+ Seats in 2027 Goa Elections: Bawankule",
+    "published": "2026-12-16T14:21:02+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=OJVfTSufidI"
+  },
+  {
+    "id": "xNG8_B9LSDQ",
+    "title": "Court Acquits Police Inspector Sandhya Gupta in 2007 Bribery Case",
+    "published": "2026-12-16T14:19:15+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=xNG8_B9LSDQ"
+  },
+  {
+    "id": "AL1GIpG6010",
+    "title": "Alliance with MGP Will Be Finalised Soon; Meeting to Be Held Shortly: Chandrashekhar Bawankule",
+    "published": "2026-12-16T14:12:47+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=AL1GIpG6010"
+  },
+  {
+    "id": "W_bOM_sKpcM",
+    "title": "CM Dr Pramod Sawant Brief After meeting with Election Co-charge Chandrashekar Bawankule",
+    "published": "2026-12-16T14:09:44+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=W_bOM_sKpcM"
+  },
+  {
+    "id": "9Nd8bVci6w8",
+    "title": "Goa BJP In charge Chandrashekar Bawankule brief after meeting with Ministers and MLA",
+    "published": "2026-12-16T14:08:27+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=9Nd8bVci6w8"
+  },
+  {
+    "id": "TbEh9ZAVB8w",
+    "title": "THE ROUNDUP | NEWS UPDATE | 16/12/2026 | GNH",
+    "published": "2026-12-16T14:05:41+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=TbEh9ZAVB8w"
+  },
+  {
+    "id": "blu0Uamn8B4",
+    "title": "Konkani Prime News 161226",
+    "published": "2026-12-16T14:04:27+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=blu0Uamn8B4"
+  },
+  {
+    "id": "7CiTz9daTCI",
+    "title": "Deputy Solicitor General of India Adv. Pravin Faldesai on ST reservation | Gomantak TV",
+    "published": "2026-12-16T14:00:32+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=7CiTz9daTCI"
+  },
+  {
+    "id": "V6LBcOQglZw",
+    "title": "Learning from Senior Citizen's Experience | Jit Arolkar | Prudent |161226",
+    "published": "2026-12-16T14:00:09+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=V6LBcOQglZw"
+  },
+  {
+    "id": "D1-TrhP5Sbs",
+    "title": "Goa Congress Raises Long-Pending Issues of Fisherfolk||GOA365 TV",
+    "published": "2026-12-16T14:00:00+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=D1-TrhP5Sbs"
+  },
+  {
+    "id": "TVSklxUeZDg",
+    "title": "Adani Joins Tata in Goa Power Distribution Race || GOA365 TV",
+    "published": "2026-12-16T13:45:13+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=TVSklxUeZDg"
+  },
+  {
+    "id": "9SYTTAz-67g",
+    "title": "Goa ST Reservation Case Reaches Crucial Stage Ahead Of 2027 Polls",
+    "published": "2026-12-16T13:43:39+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=9SYTTAz-67g"
+  },
+  {
+    "id": "RPVBOBqMSlE",
+    "title": "Comba Residents on Alert After Videos of Suspected Thieves Surface",
+    "published": "2026-12-16T13:33:38+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=RPVBOBqMSlE"
+  },
+  {
+    "id": "d_E3vTPTep0",
+    "title": "CAR KNOCKS DOWN PERSON IN MAPUSA | NEWS UPDATE | 16/12/2026 | GNH",
+    "published": "2026-12-16T13:33:28+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=d_E3vTPTep0"
+  },
+  {
+    "id": "7I84r48XWuA",
+    "title": "Halarnkar Says He Will Become MLA for the Fourth Time",
+    "published": "2026-12-16T13:23:48+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=7I84r48XWuA"
+  },
+  {
+    "id": "EIp4SuakLfw",
+    "title": "90% of Promises Made in 2022 Election Manifesto Fulfilled: CM Sawant",
+    "published": "2026-12-16T13:20:18+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=EIp4SuakLfw"
+  },
+  {
+    "id": "UvjZrXyh99Q",
+    "title": "Sachin Parab Backs BJP’s Mandrem Candidate, Questions Sitting MLA’s Performance",
+    "published": "2026-12-16T13:18:57+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=UvjZrXyh99Q"
+  },
+  {
+    "id": "MlhS1JClNXI",
+    "title": "Goa Set for Another Sunny and Dry Day || GOA365 TV",
+    "published": "2026-12-16T13:14:36+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=MlhS1JClNXI"
+  },
+  {
+    "id": "eizF5Ca6bCw",
+    "title": "Fisheries Production Rises 24.8%, Animal Husbandry Budget Up 69% In Five Years",
+    "published": "2026-12-16T13:05:45+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=eizF5Ca6bCw"
+  },
+  {
+    "id": "MJPn1R8l4HI",
+    "title": "EMI’s Roll On as Mining Trucks Wait Idle in Mayem & Shirgao||GOA365 TV",
+    "published": "2026-12-16T12:53:04+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=MJPn1R8l4HI"
+  },
+  {
+    "id": "sWVnyE1joU8",
+    "title": "Goa 360° Prime Time | Editor | Prudent | 161226",
+    "published": "2026-12-16T12:49:08+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=sWVnyE1joU8"
+  },
+  {
+    "id": "324oRKMf6qA",
+    "title": "Goa Fishermen Congress Slams Fisheries Dept Over Subsidies, Bull Trawling & Enforcement",
+    "published": "2026-12-16T12:43:18+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=324oRKMf6qA"
+  },
+  {
+    "id": "0I1MVctyBGc",
+    "title": "BJP to Prepare 2027 Manifesto Based on Public Feedback: Shripad Naik",
+    "published": "2026-12-16T12:35:13+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=0I1MVctyBGc"
+  },
+  {
+    "id": "cZCVfnG7X2Q",
+    "title": "Quepem Garden Crumbles as Civic Amenities Fall into Disrepair||GOA365 TV",
+    "published": "2026-12-16T12:35:03+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=cZCVfnG7X2Q"
+  },
+  {
+    "id": "k0wFyJdYyV4",
+    "title": "BJP Protecting Mining Lobbies at the Cost of Goa’s Future",
+    "published": "2026-12-16T12:25:52+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=k0wFyJdYyV4"
+  },
+  {
+    "id": "zn6kJOIO9oQ",
+    "title": "दिवचले 20 देवस्थान समितिंचो मामलेदाराच्या आदेशाक विरोध",
+    "published": "2026-12-16T12:22:26+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=zn6kJOIO9oQ"
+  },
+  {
+    "id": "-AXtP9_7yYc",
+    "title": "Two Wanted In Chhattisgarh Case Apprehended At Candolim Hotel",
+    "published": "2026-12-16T12:13:19+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=-AXtP9_7yYc"
+  },
+  {
+    "id": "_ovkky5QnSo",
+    "title": "मोलें डुप्लिकेट सोरो प्रकरण, 'ही' एक चूक, आनी...",
+    "published": "2026-12-16T12:05:36+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=_ovkky5QnSo"
+  },
+  {
+    "id": "M3ZhzFi-U9I",
+    "title": "“Don’t Ask Me About Sopte’s Viral Video; Ask Sopte”: Laxmikant Parsekar",
+    "published": "2026-12-16T12:01:49+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=M3ZhzFi-U9I"
+  },
+  {
+    "id": "PjgYUTzYT4M",
+    "title": "“New Manifesto Will Reflect People’s Aspirations”: Shripad Naik",
+    "published": "2026-12-16T11:57:30+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=PjgYUTzYT4M"
+  },
+  {
+    "id": "-vBK0DhdFrg",
+    "title": "53 Pakistani Personnel Killed in Balochistan Clashes: BLF||GOA365 TV",
+    "published": "2026-12-16T11:50:12+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=-vBK0DhdFrg"
+  },
+  {
+    "id": "4LHKUytMr7U",
+    "title": "Rising Theft Cases: Comb-Margao Residents Demand Police Action",
+    "published": "2026-12-16T10:27:06+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=4LHKUytMr7U"
+  },
+  {
+    "id": "UinqSGw4sQ8",
+    "title": "Thieves Roam Freely in Margao While Night Patrols Stay Missing||GOA365 TV",
+    "published": "2026-12-16T10:00:02+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=UinqSGw4sQ8"
+  },
+  {
+    "id": "Z5ZC4eIEYjg",
+    "title": "Two Major Roads In Calangute Set For Hot-Mixing Upgrade",
+    "published": "2026-12-16T09:45:47+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=Z5ZC4eIEYjg"
+  },
+  {
+    "id": "A1NX1pB8lhk",
+    "title": "Gaundalim Railway Overbridge to Open by April 2027: CM Sawant",
+    "published": "2026-12-16T09:26:31+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=A1NX1pB8lhk"
+  },
+  {
+    "id": "ycD6P-1e0mk",
+    "title": "Calangute To Get Road Upgrade As Hot-Mixing Works Begin",
+    "published": "2026-12-16T09:02:46+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=ycD6P-1e0mk"
+  },
+  {
+    "id": "O4GI7gHPHgQ",
+    "title": "Goa's Development Journey Must Continue Says BJP Kerala Chief",
+    "published": "2026-12-16T09:00:24+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=O4GI7gHPHgQ"
+  },
+  {
+    "id": "xekMrqmAbBU",
+    "title": "“I Don’t Believe in Tit-for-Tat Politics”: Damu Naik",
+    "published": "2026-12-16T08:25:39+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=xekMrqmAbBU"
+  },
+  {
+    "id": "eOzc0w5P9Xs",
+    "title": "BJP Media Workshop Focuses On Changing Media Trends And Communication",
+    "published": "2026-12-16T08:20:08+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=eOzc0w5P9Xs"
+  },
+  {
     "id": "tqC5DiY9IyU",
     "title": "Nilkanth Halarnkar Confident of Securing BJP Ticket, Eyes Fourth Term as MLA",
     "published": "2026-12-16T08:12:17+00:00",
     "channel": "Goa News 24",
     "link": "https://www.youtube.com/watch?v=tqC5DiY9IyU"
+  },
+  {
+    "id": "rS97QIwozo8",
+    "title": "AC Unit Goes Up in Smoke at Mapusa District Hospital OPD||GOA365 TV",
+    "published": "2026-12-16T08:08:57+00:00",
+    "channel": "Goa News 24",
+    "link": "https://www.youtube.com/watch?v=rS97QIwozo8"
   },
   {
     "id": "PC4hKVxVido",
@@ -98,13 +637,6 @@
     "link": "https://www.youtube.com/watch?v=nI5JV-0ySIM"
   },
   {
-    "id": "EULj41nrj_U",
-    "title": "PRESS CONFERENCE BY MINISTER FOR FISHERIES NILKANTH HALARNKAR | 16/12/2026 | 🔴GNH_LIVE",
-    "published": "2026-12-16T06:40:33+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=EULj41nrj_U"
-  },
-  {
     "id": "OBrFuNFa6ig",
     "title": "“Could Collapse Anytime”: Residents Flag Deteriorating Pole at Nevgi Nagar Panaji",
     "published": "2026-12-16T06:39:23+00:00",
@@ -180,27 +712,6 @@
     "published": "2026-12-16T05:15:19+00:00",
     "channel": "Goa News 24",
     "link": "https://www.youtube.com/watch?v=shquvFOWuUE"
-  },
-  {
-    "id": "SgsNIz3fsX0",
-    "title": "Konkani Prime News 151226",
-    "published": "2026-12-16T03:07:34+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=SgsNIz3fsX0"
-  },
-  {
-    "id": "Jm3zSL6xZIs",
-    "title": "Goa 360° Prime Time | Editor | Prudent | 151226",
-    "published": "2026-12-16T02:45:28+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=Jm3zSL6xZIs"
-  },
-  {
-    "id": "wFr1FZ1Y04I",
-    "title": "GOMANTAK PRIME TIME BULLETIN | 15-12--2026 | GOA NEWS | GOA LATEST UPDATES | GOMANTAK TV",
-    "published": "2026-12-16T02:16:44+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=wFr1FZ1Y04I"
   },
   {
     "id": "Jg-jcF3WnXs",
@@ -712,13 +1223,6 @@
     "published": "2026-12-15T08:59:39+00:00",
     "channel": "Goa News 24",
     "link": "https://www.youtube.com/watch?v=FX25CjZbg-o"
-  },
-  {
-    "id": "FPoj46vX1PY",
-    "title": "PRESS CONFERENCE BY MINISTER FOR FISHERIES NILKANTH HALARNKAR | 16/12/2026 | 🔴GNH_LIVE",
-    "published": "2026-12-15T06:03:02+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=FPoj46vX1PY"
   },
   {
     "id": "mkJ4ZHbcsA8",
@@ -1594,509 +2098,5 @@
     "published": "2026-12-13T11:27:39+00:00",
     "channel": "Goa News 24",
     "link": "https://www.youtube.com/watch?v=tRlfqW6hD3k"
-  },
-  {
-    "id": "agkS1W97YaM",
-    "title": "CM Pramod Sawant Pays Tribute to Pinto Revolt Martyrs in Panaji",
-    "published": "2026-12-13T11:17:25+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=agkS1W97YaM"
-  },
-  {
-    "id": "gzbbbPU2Akw",
-    "title": "PRESS BRIEFING ON FARMERS ISSUES IN GOA BY AKHILESH SHUKLA AND OTHER LEADERS AT CONGRESS HOUSE",
-    "published": "2026-12-13T11:16:18+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=gzbbbPU2Akw"
-  },
-  {
-    "id": "jKvHmrPSYbo",
-    "title": "People Will Never Question Sanguem’s Development - Min. Subhash Phal Dessai",
-    "published": "2026-12-13T11:11:00+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=jKvHmrPSYbo"
-  },
-  {
-    "id": "fDujK8_isXA",
-    "title": "Goa Jagor Association Brings the 14th Jagor Mahotsav to Mardol||GOA365 TV",
-    "published": "2026-12-13T11:04:55+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=fDujK8_isXA"
-  },
-  {
-    "id": "SuR-77n3ngY",
-    "title": "Kisan Congress gives Goa Government 15-day ultimatum over farmers' issues",
-    "published": "2026-12-13T11:04:41+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=SuR-77n3ngY"
-  },
-  {
-    "id": "Nn4F3pZy7I4",
-    "title": "Konkani Prime News 131226",
-    "published": "2026-12-13T10:50:00+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=Nn4F3pZy7I4"
-  },
-  {
-    "id": "Hh7TZ_0Vv-M",
-    "title": "Clock Ticks for the Sal as Encroachment, Sewage Fears Refuse to Fade||GOA365 TV",
-    "published": "2026-12-13T10:45:23+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=Hh7TZ_0Vv-M"
-  },
-  {
-    "id": "av41LrFaag8",
-    "title": "Goa Receives 'Konkan-Kashi' Certificate",
-    "published": "2026-12-13T10:21:01+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=av41LrFaag8"
-  },
-  {
-    "id": "MVb3kal6eMM",
-    "title": "Garbage Dumping Raises Concern at Cuncolim Industrial Estate || GOA365 TV",
-    "published": "2026-12-13T10:00:07+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=MVb3kal6eMM"
-  },
-  {
-    "id": "CHLnxF1PfFc",
-    "title": "KULAGAR DAY 2026 | 13/12/2026 | GNH",
-    "published": "2026-12-13T08:55:17+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=CHLnxF1PfFc"
-  },
-  {
-    "id": "46j0Q_roilQ",
-    "title": "Salgaonkar Mine Shut for 8 Months; 110 Truck Owners in Financial Crisis",
-    "published": "2026-12-13T08:31:23+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=46j0Q_roilQ"
-  },
-  {
-    "id": "W_uBniWiRHA",
-    "title": "CM Pramod Sawant inaugurates Suvarnadeep Padh Path at Shiv Amrut Sarovar, Fatorda",
-    "published": "2026-12-13T08:25:49+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=W_uBniWiRHA"
-  },
-  {
-    "id": "S_40SZsWGHc",
-    "title": "Borim Gears Up to Celebrate 29th Vardhapan Din of Sai Baba Temple||GOA365 TV",
-    "published": "2026-12-13T07:58:20+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=S_40SZsWGHc"
-  },
-  {
-    "id": "RcD9DrCIIcI",
-    "title": "Central Leadership To Discuss Utpal’s Possible BJP Return: Damu Naik",
-    "published": "2026-12-13T06:55:30+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=RcD9DrCIIcI"
-  },
-  {
-    "id": "wyDB8D428hY",
-    "title": "Goa Plans ₹120 Crore Annual Budget for State Cares",
-    "published": "2026-12-13T06:55:29+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=wyDB8D428hY"
-  },
-  {
-    "id": "eTpyrng5nUg",
-    "title": "Political Harassment In Dabolim? Complainant Denies Complaint!",
-    "published": "2026-12-13T06:36:58+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=eTpyrng5nUg"
-  },
-  {
-    "id": "Ww7lgZcAXg8",
-    "title": "Min. Khaunte Remembers Late Manohar Parrikar on His Birth Anniversary",
-    "published": "2026-12-13T06:12:44+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=Ww7lgZcAXg8"
-  },
-  {
-    "id": "MpxJNEXrpDk",
-    "title": "Talk from the Heart || The Science & Soul of Aromatherapy with Dr. Blossom Kochhar",
-    "published": "2026-12-13T06:00:09+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=MpxJNEXrpDk"
-  },
-  {
-    "id": "TaFWG-Qvsk8",
-    "title": "Tribute Paid to Late Manohar Parrikar on His 71st Birth Anniversary",
-    "published": "2026-12-13T05:38:45+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=TaFWG-Qvsk8"
-  },
-  {
-    "id": "sZFcq-jmDMg",
-    "title": "SALAULIM BOTANICAL GARDEN UNVEILS NEW ATTRACTIONS",
-    "published": "2026-12-13T05:26:27+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=sZFcq-jmDMg"
-  },
-  {
-    "id": "NknZvVn1ak0",
-    "title": "Congress Screening Committee Reviews Aspirants Candidates",
-    "published": "2026-12-12T16:45:49+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=NknZvVn1ak0"
-  },
-  {
-    "id": "J7cQIG8N9G4",
-    "title": "STRAIGHT FORWARD WITH NENE | भाऊसायब, बाळासायब आनी प्रादेशीक अस्मितायेंतलो फरक! | EP 39",
-    "published": "2026-12-12T16:15:19+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=J7cQIG8N9G4"
-  },
-  {
-    "id": "4kYG6tbChQM",
-    "title": "THE ROUNDUP | NEWS UPDATE | 12/12/2026 | GNH",
-    "published": "2026-12-12T16:00:10+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=4kYG6tbChQM"
-  },
-  {
-    "id": "pLy-Pk4XUDs",
-    "title": "EXCLUSIVE INTERVIEW | BJP’S OFFER & CONGRESS TICKET | ft. MILIND NAIK",
-    "published": "2026-12-12T14:30:20+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=pLy-Pk4XUDs"
-  },
-  {
-    "id": "SIyNlLI_jn0",
-    "title": "RGP TERMINATION DISPUTE | MANOJ VS VIRESH | NEWS UPDATE | 12/12/2026 | GNH",
-    "published": "2026-12-12T14:15:00+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=SIyNlLI_jn0"
-  },
-  {
-    "id": "vFUUbal1Lds",
-    "title": "In Focus | Protests, Politics and Goa's future - The Youth camaraderie | EP 14",
-    "published": "2026-12-12T12:30:09+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=vFUUbal1Lds"
-  },
-  {
-    "id": "6TXQ55cyck0",
-    "title": "Salaulim Botanical Garden Gets New Attractions; Renovated Facilities Inaugurated | Gomantak TV",
-    "published": "2026-12-12T12:25:33+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=6TXQ55cyck0"
-  },
-  {
-    "id": "weWlfeAe8bg",
-    "title": "Bicholim News - Bicholim  Fire Brigade Quickly Controls Grassland Fire | Gomantak TV",
-    "published": "2026-12-12T12:22:18+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=weWlfeAe8bg"
-  },
-  {
-    "id": "WWyCrbasKRc",
-    "title": "Goa's First-Ever Road Milling Begins in Vasco; Rs 5 Crore Project to Transform F L Gomes Road",
-    "published": "2026-12-12T12:16:56+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=WWyCrbasKRc"
-  },
-  {
-    "id": "ftM97Cru5AE",
-    "title": "Margao Banner Cleanup - High Court Directive Prompts Municipal Action | Gomantak TV",
-    "published": "2026-12-12T12:15:58+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=ftM97Cru5AE"
-  },
-  {
-    "id": "MCE-04oznpw",
-    "title": "Free CBT-2 Coaching for Police Constable, LDC Aspirants in Mapusa",
-    "published": "2026-12-12T12:12:58+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=MCE-04oznpw"
-  },
-  {
-    "id": "1C9WC462wek",
-    "title": "Goan Takes Up 4,200-km World Record Challenge in 60 Days",
-    "published": "2026-12-12T12:12:53+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=1C9WC462wek"
-  },
-  {
-    "id": "HCtlfOAs6s4",
-    "title": "Mhajo Flat Scheme Awareness Camp Held in Mapusa",
-    "published": "2026-12-12T12:12:28+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=HCtlfOAs6s4"
-  },
-  {
-    "id": "DV-qAnTH-KA",
-    "title": "Sankhali News - Women's Reservation to boost Viksit Bharat 2047 : CM | Gomantak TV",
-    "published": "2026-12-12T12:10:31+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=DV-qAnTH-KA"
-  },
-  {
-    "id": "_Czxvm5VtlA",
-    "title": "Min. Digambar Kamat Inaugurated Ai & Robotics Exhibition At Margao School | Gomantak TV",
-    "published": "2026-12-12T12:03:34+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=_Czxvm5VtlA"
-  },
-  {
-    "id": "-0TAW5EcO60",
-    "title": "Min. Sankalp Amonkar Launches ₹60 Lakh Internal Road Hotmixing Works At Sada | Gomantak TV",
-    "published": "2026-12-12T12:01:27+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=-0TAW5EcO60"
-  },
-  {
-    "id": "NL6d1f8ywp4",
-    "title": "Makkal Kaavalan | Tollywood Movie | Blockbuster Review | Prudent | 121226",
-    "published": "2026-12-12T12:00:52+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=NL6d1f8ywp4"
-  },
-  {
-    "id": "vM6cz0AkQBo",
-    "title": "Jayashree Parwar: A Village Women's Story | Prudent Network | 121226",
-    "published": "2026-12-12T11:55:35+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=vM6cz0AkQBo"
-  },
-  {
-    "id": "tukA-87DTFc",
-    "title": "EXCISE VIGIL OVER LIQUOR! | NEWS UPDATE | 12/12/2026 | GNH",
-    "published": "2026-12-12T11:55:30+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=tukA-87DTFc"
-  },
-  {
-    "id": "tSHE5Y4Ev_g",
-    "title": "Sankalp Amonkar Launches ₹60 Lakh Internal Road Hotmixing Works at Sada",
-    "published": "2026-12-12T11:54:38+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=tSHE5Y4Ev_g"
-  },
-  {
-    "id": "e9z1TA7qYvA",
-    "title": "CM Sawant on One-Day Assembly Session and Bills Passed",
-    "published": "2026-12-12T11:48:41+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=e9z1TA7qYvA"
-  },
-  {
-    "id": "Gh4FsCCvrLo",
-    "title": "Goa 360° Prime Time | Editor | Prudent | 121226",
-    "published": "2026-12-12T11:47:46+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=Gh4FsCCvrLo"
-  },
-  {
-    "id": "hbPp0JYYeSQ",
-    "title": "All India Traditional Artists’ Painting Camp Concludes At Partagali Mutt",
-    "published": "2026-12-12T11:41:29+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=hbPp0JYYeSQ"
-  },
-  {
-    "id": "ixLBCYaUqT8",
-    "title": "Peddem Junction Closed; Traffic Chaos, Locals Face Inconvenience",
-    "published": "2026-12-12T11:38:42+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=ixLBCYaUqT8"
-  },
-  {
-    "id": "SqKci4f_rS4",
-    "title": "Salaulim Botanical Garden Gets New Attractions on GFDC Foundation Day",
-    "published": "2026-12-12T11:18:00+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=SqKci4f_rS4"
-  },
-  {
-    "id": "7i-tXKaB7F0",
-    "title": "Sankalp Amonkar Addresses Media After One-Day Assembly Session",
-    "published": "2026-12-12T11:11:28+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=7i-tXKaB7F0"
-  },
-  {
-    "id": "GeJ0qHNv-a8",
-    "title": "After Mollem Liquor Scandal, Excise Dept Tightens Vigil Ahead of 2027 Polls",
-    "published": "2026-12-12T11:09:17+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=GeJ0qHNv-a8"
-  },
-  {
-    "id": "fzLezfjOt4g",
-    "title": "SAWANT ANNOUNCES RESTORATION OF WELFARE BENEFITS FOR 3,719 BENEFICIARIES TILL MARCH 2027",
-    "published": "2026-12-12T11:05:35+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=fzLezfjOt4g"
-  },
-  {
-    "id": "2A7crU1SFO0",
-    "title": "Deviya Rane Welcomes Women’s Reservation Bill in Assembly",
-    "published": "2026-12-12T11:02:40+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=2A7crU1SFO0"
-  },
-  {
-    "id": "VK2ZHitSzi8",
-    "title": "Mapusa Municipality Faces Questions Over Neglected Vehicles||GOA365 TV",
-    "published": "2026-12-12T11:00:13+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=VK2ZHitSzi8"
-  },
-  {
-    "id": "Ep6Xp8H3DW0",
-    "title": "SAWANT: WOMEN’S RESERVATION, DELIMITATION REFORMS WILL STRENGTHEN VIKSIT BHARAT 2047 VISION",
-    "published": "2026-12-12T10:52:45+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=Ep6Xp8H3DW0"
-  },
-  {
-    "id": "QH3Otp6JU_8",
-    "title": "Sanguem Spans 60 Km, Increase in Constituencies Will Be Beneficial: Subhash Phal Dessai",
-    "published": "2026-12-12T10:52:18+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=QH3Otp6JU_8"
-  },
-  {
-    "id": "ryrwECBh8Lw",
-    "title": "DAYLIGHT ROBBERY! | ₹9.33 LAKH LOOTED! | NEWS UPDATE | 12/12/2026 | GNH",
-    "published": "2026-12-12T10:44:48+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=ryrwECBh8Lw"
-  },
-  {
-    "id": "ldTV7xMNrYo",
-    "title": "4,500 PM Surya Ghar Applications Completed, Goa Seeks More Time",
-    "published": "2026-12-12T10:36:12+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=ldTV7xMNrYo"
-  },
-  {
-    "id": "yHAR_17ye1E",
-    "title": "MLA Viresh Borkar Briefs Media After Assembly Session",
-    "published": "2026-12-12T10:22:37+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=yHAR_17ye1E"
-  },
-  {
-    "id": "_wy3SQNtN40",
-    "title": "HOUSE BURGLED IN BROAD DAYLIGHT AT SAMARTH COLONY, NANODA",
-    "published": "2026-12-12T10:22:36+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=_wy3SQNtN40"
-  },
-  {
-    "id": "wb6eaPXyGuY",
-    "title": "Azossim-Mandur Land Dispute Reaches Chief Minister's Door||GOA365 TV",
-    "published": "2026-12-12T10:15:10+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=wb6eaPXyGuY"
-  },
-  {
-    "id": "GH7d5jMOZNI",
-    "title": "Vasco News - Goa’s First Ever Road Milling Begins In Vasco, ₹5 Crore Project Launched | Gomantak TV",
-    "published": "2026-12-12T10:13:43+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=GH7d5jMOZNI"
-  },
-  {
-    "id": "4nd-6hmFIug",
-    "title": "Sankhali News - Goa’s Amardeep Popkar Begins 4,200 Km World Record Mission | Gomantak TV",
-    "published": "2026-12-12T10:06:55+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=4nd-6hmFIug"
-  },
-  {
-    "id": "av9nCCPd_8s",
-    "title": "Khaunte Welcomes Women’s Reservation Bill, Hails PM Modi’s Push For Women’s Political Representation",
-    "published": "2026-12-12T10:04:29+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=av9nCCPd_8s"
-  },
-  {
-    "id": "krse9kz40NM",
-    "title": "PYTHON SPOTTED CROSSING ROAD AT PORASKADE-WARKHAND ON PERNEM MAIN ROAD",
-    "published": "2026-12-12T09:57:46+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=krse9kz40NM"
-  },
-  {
-    "id": "iEADaK4hwEg",
-    "title": "Headlines at 3pm",
-    "published": "2026-12-12T09:52:29+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=iEADaK4hwEg"
-  },
-  {
-    "id": "o2DHt6_DnbM",
-    "title": "Vishwajit Rane Welcomes Women’s Reservation Bill, Praises PM Modi’s Persistence",
-    "published": "2026-12-12T09:46:48+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=o2DHt6_DnbM"
-  },
-  {
-    "id": "3BoRTCFr5Mk",
-    "title": "Shirvodem Residents Oppose Laundry Unit in Residential Complex, Raise Pollution Concerns",
-    "published": "2026-12-12T09:42:01+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=3BoRTCFr5Mk"
-  },
-  {
-    "id": "5GW3EENS_BU",
-    "title": "Beverage Truck Overturns at Merces Junction After Tyre Burst",
-    "published": "2026-12-12T09:32:19+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=5GW3EENS_BU"
-  },
-  {
-    "id": "1-AbNkp5rbg",
-    "title": "Thieves Break Into Nanoda House, Steal Valuables Worth Lakhs||GOA365 TV",
-    "published": "2026-12-12T09:26:12+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=1-AbNkp5rbg"
-  },
-  {
-    "id": "8OaPzhd4j_w",
-    "title": "Girish Chodankar Launches ‘O Ghara’ Under Goy Rakhon Abhiyan in Margao",
-    "published": "2026-12-12T09:22:57+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=8OaPzhd4j_w"
-  },
-  {
-    "id": "5eZsyghS5m4",
-    "title": "Second Instance of Alleged Unauthorised Petha Vending Reported Near Guirim Primary School",
-    "published": "2026-12-12T09:15:40+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=5eZsyghS5m4"
-  },
-  {
-    "id": "LSGTQXH3Y_Q",
-    "title": "Saligao Farmers Hit by Stray Cattle Menace; Sarpanch Warns Owners",
-    "published": "2026-12-12T09:12:49+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=LSGTQXH3Y_Q"
-  },
-  {
-    "id": "u_LLyRZqT8s",
-    "title": "GOA’S FIRST-EVER ROAD MILLING WORK BEGINS IN VASCO",
-    "published": "2026-12-12T09:11:40+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=u_LLyRZqT8s"
-  },
-  {
-    "id": "_9X-mAEN5nE",
-    "title": "After LAQ Revelations, Villagers Demand Criminal Action Against Dodamani and Officials",
-    "published": "2026-12-12T09:01:47+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=_9X-mAEN5nE"
-  },
-  {
-    "id": "2GhsxYugJu8",
-    "title": "All Calangute Congress Ticket Aspirants Promise Unity Against BJP",
-    "published": "2026-12-12T08:57:14+00:00",
-    "channel": "Goa News 24",
-    "link": "https://www.youtube.com/watch?v=2GhsxYugJu8"
   }
 ]
