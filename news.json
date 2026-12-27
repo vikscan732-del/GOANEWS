@@ -2,49 +2,301 @@
   {
     "rank": 1,
     "category": "Politics",
-    "headline": "Congress Announces First 11 Candidates for 2027 Goa Polls",
-    "summary": "The Congress party has released its initial list of 11 candidates for the upcoming 2027 Goa Assembly elections. The selection includes sitting MLAs, new faces, and turncoats as the party prepares for the polls."
+    "headline": "Congress Announces First 11 Candidates",
+    "summary": "The Congress party has released its initial list of 11 candidates, featuring a mix of sitting MLAs, new faces, and turncoats, for the upcoming 2027 Goa Assembly elections."
   },
   {
     "rank": 2,
     "category": "Politics",
-    "headline": "Goa Congress Faces Seat-Sharing Hurdles with GFP and RGP",
-    "summary": "The Goa Congress is experiencing difficulties in forming a unified anti-BJP front. Seat-sharing talks with regional parties like the GFP and RGP have currently stalled."
+    "headline": "Congress Seals Alliance with GFP and RGP",
+    "summary": "Ahead of the 2027 Goa assembly polls, the Congress party has successfully finalized an electoral alliance with the Goa Forward Party and the Revolutionary Goans Party."
   },
   {
     "rank": 3,
-    "category": "Crime",
-    "headline": "Prime Suspect in Coimbatore Techie Murder Arrested in Goa",
-    "summary": "The prime suspect involved in the murder and beheading of a Coimbatore IT employee has been captured in Goa. Local police tracked the accused following a phone call made to his family."
+    "category": "Politics",
+    "headline": "Goa Congress Faces Seat-Sharing Hurdles",
+    "summary": "The Goa Congress is facing internal friction and stalled seat-sharing talks with allies like the GFP and RGP as it struggles to build a unified anti-BJP front."
   },
   {
     "rank": 4,
-    "category": "Tourism",
-    "headline": "Goa Tourism Faces Criticism Over High Taxi Fares and Infrastructure",
-    "summary": "Tourists and entrepreneurs have raised concerns about Goa's expensive taxi services, poor hotel conditions, and contaminated beaches. The state's tourism pitch continues to struggle with these last-mile and infrastructure challenges."
+    "category": "Crime",
+    "headline": "Coimbatore IT Employee Murder Suspect Arrested in Goa",
+    "summary": "The prime suspect in the gruesome beheading of a Coimbatore IT employee has been apprehended in Goa by law enforcement agencies."
   },
   {
     "rank": 5,
-    "category": "Tourism",
-    "headline": "Goa CM Warns Social Media Influencers Over Critical Tourism Posts",
-    "summary": "Goa Chief Minister Pramod Sawant has warned of strict legal action against individuals and influencers attempting to defame the state's tourism sector. Authorities have already flagged multiple social media accounts for critical posts."
+    "category": "Crime",
+    "headline": "Prime Murder Suspect Nabbed in Goa",
+    "summary": "Following the murder of a techie in Coimbatore, the accused boyfriend who fled the state was tracked down and arrested in Goa."
   },
   {
     "rank": 6,
-    "category": "Civic",
-    "headline": "Goa's Scheduled Tribe Population Pegged at 1.33 Lakh",
-    "summary": "The Centre has officially notified the 2001 Census figures, placing Goa's Scheduled Tribe population at 1.33 lakh, which accounts for 9.9% of the state's total. Chief Minister Pramod Sawant stated that notifying this population fulfills a key BJP commitment."
+    "category": "Crime",
+    "headline": "Accused Boyfriend Arrested in Goa After Beheading",
+    "summary": "A day after a techie was found beheaded in Coimbatore, police successfully tracked down and arrested the prime suspect in Goa."
   },
   {
     "rank": 7,
-    "category": "Civic",
-    "headline": "Canacona Residents Fear Water Crisis Due to Low Dam Levels",
-    "summary": "With the Chapoli dam water level dropping to 60% in December, residents in Canacona are bracing for a potential severe water shortage by February."
+    "category": "Tourism",
+    "headline": "Goa Hotels Report Over 90% Occupancy",
+    "summary": "Driven by a surge in demand for the Christmas and New Year holidays, Goa hotels have reported occupancy rates exceeding 90%, boosting the festive economy."
   },
   {
     "rank": 8,
+    "category": "Tourism",
+    "headline": "How the 'Taxi Mafia' is Impacting Tourism",
+    "summary": "Unregulated taxi fares and high transportation costs in Goa are creating a negative experience and driving potential tourists away."
+  },
+  {
+    "rank": 9,
+    "category": "Tourism",
+    "headline": "Goa CM Warns Against Defaming Tourism",
+    "summary": "The Chief Minister of Goa has issued a stern warning of strict legal action against social media influencers and individuals posting content that defames the state's tourism sector."
+  },
+  {
+    "rank": 10,
+    "category": "Civic",
+    "headline": "Centre Notifies Goa's ST Population at 9.9%",
+    "summary": "The Central government has notified Goa's Scheduled Tribe population figures from the 2001 Census, paving the way for the reservation of four Assembly seats."
+  },
+  {
+    "rank": 11,
+    "category": "Civic",
+    "headline": "Goa Scheduled Tribes Population Pegged at 1.33 Lakh",
+    "summary": "Based on notified 2001 Census figures, Goa's ST population stands at 1.33 lakh, accounting for 9.9 percent of the state's total population."
+  },
+  {
+    "rank": 12,
+    "category": "Civic",
+    "headline": "Centre Notifies 2001 Census for ST Population",
+    "summary": "The official notification of the 2001 Census places Goa's Scheduled Tribe population at 1.33 lakh, clearing hurdles for political reservations."
+  },
+  {
+    "rank": 13,
+    "category": "General",
+    "headline": "Ten Lost Bengaluru Trekkers Rescued in Goa Forest",
+    "summary": "A group of ten trekkers from Bengaluru who lost their way in a Goa forest has been successfully located and rescued."
+  },
+  {
+    "rank": 14,
+    "category": "Entertainment",
+    "headline": "Inside Uditi Singh's 2 BHK Goa Home",
+    "summary": "Bigg Boss 20 fame Uditi Singh's Goa residence features jungle-themed wallpaper and cozy fairy lights, showcasing a unique tropical aesthetic."
+  },
+  {
+    "rank": 15,
+    "category": "Politics",
+    "headline": "Congress, GFP, and RGP Finalize Poll Pact",
+    "summary": "The Congress party, along with regional partners GFP and RGP, has finalized its electoral alliance arrangement ahead of the upcoming Goa assembly elections."
+  },
+  {
+    "rank": 16,
+    "category": "General",
+    "headline": "Goan Cultural Centre Hosts Event in Kuwait",
+    "summary": "The Goan Cultural Centre recently organized a vibrant Goa Day celebration for the Goan diaspora living in Kuwait."
+  },
+  {
+    "rank": 17,
+    "category": "Tourism",
+    "headline": "Goa Sees 50% Rise in Tourist Footfall",
+    "summary": "Goa has recorded a significant 50 percent increase in overall tourist footfall since 2022, with the number of foreign visitors tripling over the same period."
+  },
+  {
+    "rank": 18,
+    "category": "Politics",
+    "headline": "Congress Bets on Sitting MLAs and Turncoats",
+    "summary": "In its initial candidate list for the upcoming Goa polls, the Congress party has opted for a mix of established sitting MLAs, fresh faces, and political turncoats."
+  },
+  {
+    "rank": 19,
+    "category": "Tourism",
+    "headline": "Startup CEO Complains of Overcharging Taxi Driver",
+    "summary": "A startup CEO visiting Goa vowed not to return after a local taxi driver allegedly overcharged him Rs 700 extra for a second drop at the same beach."
+  },
+  {
+    "rank": 20,
+    "category": "Entertainment",
+    "headline": "Cultural Calendar Features Home Festival and Circus",
+    "summary": "The latest cultural listings in Goa highlight upcoming local arts events, the Rambo Circus, and the Home Festival."
+  },
+  {
+    "rank": 21,
+    "category": "Tourism",
+    "headline": "Goa CM Flags Social Media Accounts Over Tourism",
+    "summary": "Six social media accounts have been flagged by Goa authorities, with the Chief Minister warning influencers of strict action for posting critical content about the state's tourism."
+  },
+  {
+    "rank": 22,
+    "category": "Civic",
+    "headline": "Goa Venues Pledge Midnight Outdoor Music Cutoff",
+    "summary": "Entertainment and hospitality venues across Goa have voluntarily pledged to enforce a strict midnight cutoff for outdoor music."
+  },
+  {
+    "rank": 23,
+    "category": "Entertainment",
+    "headline": "Serendipity Arts Festival Highlights Goan Cuisine",
+    "summary": "The Serendipity Arts Festival in Panjim is offering visitors a rich culinary experience featuring authentic Goan food and diverse artistic displays."
+  },
+  {
+    "rank": 24,
+    "category": "Crime",
+    "headline": "Murder Suspect Brought Back to Coimbatore",
+    "summary": "Following his arrest in Goa, the prime suspect in the Coimbatore techie murder case has been safely transported back by police for further interrogation."
+  },
+  {
+    "rank": 25,
+    "category": "Tourism",
+    "headline": "Rare Photographs Capture Old Goa's Past",
+    "summary": "A newly showcased collection of rare photographs offers a nostalgic glimpse into everyday life in Old Goa between 1950 and 1987."
+  },
+  {
+    "rank": 26,
+    "category": "Politics",
+    "headline": "Congress Names 11 Candidates for Goa Elections",
+    "summary": "The Congress party announced its first batch of 11 candidates, including figures like Chirag Naik and Milind Prabhu, for the upcoming Goa polls."
+  },
+  {
+    "rank": 27,
+    "category": "Tourism",
+    "headline": "Goa Tourism Faces Last-Mile Pricing and Infrastructure Issues",
+    "summary": "Despite strong visitor numbers, Goa's tourism sector continues to grapple with persistent challenges related to last-mile transport fares and infrastructural gaps."
+  },
+  {
+    "rank": 28,
+    "category": "Politics",
+    "headline": "Shivakumar Predicts Congress-Led Win in Goa",
+    "summary": "Senior Congress leader DK Shivakumar stated that Goa voters are looking for a change and expressed confidence that the Congress-led alliance will form the next government."
+  },
+  {
+    "rank": 29,
+    "category": "Crime",
+    "headline": "Police Obtain Transit Warrant for Murder Suspect",
+    "summary": "Coimbatore police successfully secured a transit warrant in Goa to bring back the prime suspect who fled there following the alleged beheading of his girlfriend."
+  },
+  {
+    "rank": 30,
+    "category": "Politics",
+    "headline": "Goa Congress Struggles to Build Unified Opposition",
+    "summary": "Internal disagreements continue to plague the Goa Congress unit as it attempts to forge a cohesive anti-BJP front with regional outfits."
+  },
+  {
+    "rank": 31,
+    "category": "Politics",
+    "headline": "Congress Forms Coalition With Two Goan Parties",
+    "summary": "In preparation for the 2027 Assembly elections, the Congress party has officially joined hands with two prominent regional entities in Goa."
+  },
+  {
+    "rank": 32,
+    "category": "Crime",
+    "headline": "Youth Arrested in Goa for Girlfriend's Murder",
+    "summary": "A young man has been apprehended in Goa by authorities for allegedly murdering and beheading his estranged girlfriend in Coimbatore."
+  },
+  {
+    "rank": 33,
+    "category": "Crime",
+    "headline": "IT Employee Murder Suspect Under Police Custody",
+    "summary": "Following his capture in Goa, the prime suspect in the IT professional murder case has been brought to Coimbatore as investigations proceed."
+  },
+  {
+    "rank": 34,
+    "category": "Politics",
+    "headline": "Jack Sukhija Included in Congress Candidate List",
+    "summary": "Jack Sukhija is among the notable names featured on the Congress party's first list of 11 candidates for the upcoming Goa elections."
+  },
+  {
+    "rank": 35,
+    "category": "Politics",
+    "headline": "Congress Partners With GFP and RGP for 2027",
+    "summary": "The Congress party has formalized a tripartite coalition with the Goa Forward Party and the Revolutionary Goans Party ahead of the 2027 Assembly elections."
+  },
+  {
+    "rank": 36,
+    "category": "Crime",
+    "headline": "Details Emerge on Coimbatore Murder Suspect's Arrest in Goa",
+    "summary": "New details have surfaced regarding how the prime suspect in the high-profile Coimbatore murder case was successfully tracked down and captured in Goa."
+  },
+  {
+    "rank": 37,
+    "category": "Crime",
+    "headline": "Boyfriend Arrested in Goa Over Techie's Beheading",
+    "summary": "The boyfriend accused of beheading a woman techie in Coimbatore has been successfully arrested by police teams operating in Goa."
+  },
+  {
+    "rank": 38,
+    "category": "Tourism",
+    "headline": "MP's 'Mini Goa' Island Faces Maintenance Crisis",
+    "summary": "A Rs 30 crore artificial island project built in Madhya Pradesh to mimic Goa is currently struggling with severe maintenance and financial upkeep issues."
+  },
+  {
+    "rank": 39,
+    "category": "Crime",
+    "headline": "Severed Head Recovered from Coimbatore Lake",
+    "summary": "A day after the suspect was arrested in Goa, police in Coimbatore recovered the severed head of the woman techie from a local lake."
+  },
+  {
+    "rank": 40,
+    "category": "Crime",
+    "headline": "Prime Murder Suspect Captured in Goa",
+    "summary": "Authorities have successfully apprehended the prime suspect in the Coimbatore IT woman murder case following a manhunt that led to Goa."
+  },
+  {
+    "rank": 41,
+    "category": "Politics",
+    "headline": "Congress Releases First Slate of 11 Candidates",
+    "summary": "The Congress party has officially rolled out its first set of 11 candidates to contest the upcoming 2027 Goa Assembly elections."
+  },
+  {
+    "rank": 42,
+    "category": "Weather",
+    "headline": "Rising Air Pollution Mars Christmas Cheer",
+    "summary": "Festive celebrations in parts of Goa were negatively impacted this season due to a noticeable spike in local air pollution levels."
+  },
+  {
+    "rank": 43,
+    "category": "Crime",
+    "headline": "Techie Murder Suspect Transferred to Coimbatore",
+    "summary": "The prime suspect in the Tamil Nadu woman techie murder has been successfully transferred from Goa to Coimbatore under police custody."
+  },
+  {
+    "rank": 44,
+    "category": "Politics",
+    "headline": "Surendra Furtado Expresses Discontent Over Ticket",
+    "summary": "A cryptic social media post by Surendra Furtado has hinted at underlying discontent within the Congress ranks after he missed out on getting an election ticket."
+  },
+  {
+    "rank": 45,
+    "category": "General",
+    "headline": "The Mindful Goan: Reflecting on the Value of Time",
+    "summary": "A local lifestyle column emphasizes the importance of mindfulness and appreciating time as life's most valuable asset."
+  },
+  {
+    "rank": 46,
+    "category": "Politics",
+    "headline": "Mormugao Congress Workers Protest Candidate Selection",
+    "summary": "Local Congress workers in Mormugao have voiced their strong opposition to the party's decision regarding the Milind candidature."
+  },
+  {
+    "rank": 47,
+    "category": "Civic",
+    "headline": "Traffic Restrictions Imposed on Vagator-Ozran Road",
+    "summary": "Goa authorities have implemented specific traffic restrictions along the Vagator-Ozran road corridor from December 27 to 31 to manage festive crowds."
+  },
+  {
+    "rank": 48,
+    "category": "Politics",
+    "headline": "Sanguem Congress Opposes Seat Sharing With GFP",
+    "summary": "Local Congress members in Sanguem have raised objections against allotting their constituency to the Goa Forward Party as part of the alliance agreement."
+  },
+  {
+    "rank": 49,
+    "category": "Civic",
+    "headline": "Canacona Fears Water Crisis Due to Low Dam Levels",
+    "summary": "With the water level at the Chapoli dam dropping to 60 percent in December, residents in Canacona are bracing for a severe scarcity crisis in February."
+  },
+  {
+    "rank": 50,
     "category": "Sports",
-    "headline": "Namish Nadkarni Wins Maiden Title at BJK Squash Open",
-    "summary": "Goa's Namish Nadkarni has triumphed by securing his first-ever championship title at the BJK Squash Open. He outperformed competitors in a stellar performance."
+    "headline": "Namish Nadkarni Wins BJK Squash Open Title",
+    "summary": "Goan squash player Namish Nadkarni has clinched his maiden tournament title at the BJK Squash Open."
   }
 ]
