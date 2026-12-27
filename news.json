@@ -1,302 +1,50 @@
 [
   {
     "rank": 1,
-    "category": "Crime",
-    "headline": "Coimbatore Techie Murder Suspect Arrested in Goa",
-    "summary": "Goa police have apprehended the prime suspect in the murder of a female IT worker from Coimbatore. Tamil Nadu police are coordinating to take custody of the accused."
+    "category": "Politics",
+    "headline": "Congress Announces First 11 Candidates for 2027 Goa Polls",
+    "summary": "The Congress party has released its initial list of 11 candidates for the upcoming 2027 Goa Assembly elections. The selection includes sitting MLAs, new faces, and turncoats as the party prepares for the polls."
   },
   {
     "rank": 2,
-    "category": "Crime",
-    "headline": "Prime Suspect Held in Goa for IT Employee Murder",
-    "summary": "Authorities in Goa have detained Sanjay, the key suspect accused of killing a Coimbatore-based techie. He was located following an intensive multi-state search."
+    "category": "Politics",
+    "headline": "Goa Congress Faces Seat-Sharing Hurdles with GFP and RGP",
+    "summary": "The Goa Congress is experiencing difficulties in forming a unified anti-BJP front. Seat-sharing talks with regional parties like the GFP and RGP have currently stalled."
   },
   {
     "rank": 3,
     "category": "Crime",
-    "headline": "Beheading Accused Arrested in Goa Day After Crime",
-    "summary": "The victim's boyfriend was arrested in Goa a day after the murder of a Coimbatore techie. Police tracked the suspect down shortly after the incident."
+    "headline": "Prime Suspect in Coimbatore Techie Murder Arrested in Goa",
+    "summary": "The prime suspect involved in the murder and beheading of a Coimbatore IT employee has been captured in Goa. Local police tracked the accused following a phone call made to his family."
   },
   {
     "rank": 4,
-    "category": "Politics",
-    "headline": "Congress Announces First Candidate List for 2027 Goa Polls",
-    "summary": "The Congress party has released its initial candidate list featuring 11 names for the 2027 Goa Assembly elections. The announcement marks an early start to their campaign."
+    "category": "Tourism",
+    "headline": "Goa Tourism Faces Criticism Over High Taxi Fares and Infrastructure",
+    "summary": "Tourists and entrepreneurs have raised concerns about Goa's expensive taxi services, poor hotel conditions, and contaminated beaches. The state's tourism pitch continues to struggle with these last-mile and infrastructure challenges."
   },
   {
     "rank": 5,
-    "category": "Politics",
-    "headline": "Congress Names 11 Candidates for Upcoming Goa Elections",
-    "summary": "The Congress party has unveiled its first slate of 11 candidates contesting the 2027 Goa Assembly polls. Political preparations in the state are picking up pace."
+    "category": "Tourism",
+    "headline": "Goa CM Warns Social Media Influencers Over Critical Tourism Posts",
+    "summary": "Goa Chief Minister Pramod Sawant has warned of strict legal action against individuals and influencers attempting to defame the state's tourism sector. Authorities have already flagged multiple social media accounts for critical posts."
   },
   {
     "rank": 6,
-    "category": "Politics",
-    "headline": "First Batch of Congress Candidates Released for Goa Polls",
-    "summary": "Congress has officially declared 11 candidates in its first list for the 2027 elections in Goa. The list features key party contenders for legislative seats."
+    "category": "Civic",
+    "headline": "Goa's Scheduled Tribe Population Pegged at 1.33 Lakh",
+    "summary": "The Centre has officially notified the 2001 Census figures, placing Goa's Scheduled Tribe population at 1.33 lakh, which accounts for 9.9% of the state's total. Chief Minister Pramod Sawant stated that notifying this population fulfills a key BJP commitment."
   },
   {
     "rank": 7,
-    "category": "Tourism",
-    "headline": "High Fares and Infra Gaps Challenge Goa Tourism",
-    "summary": "Goa's push to attract tourists faces hurdles due to high local transport fares and persistent infrastructure deficiencies. Stakeholders are raising concerns over long-term impact."
+    "category": "Civic",
+    "headline": "Canacona Residents Fear Water Crisis Due to Low Dam Levels",
+    "summary": "With the Chapoli dam water level dropping to 60% in December, residents in Canacona are bracing for a potential severe water shortage by February."
   },
   {
     "rank": 8,
-    "category": "Tourism",
-    "headline": "High Taxi Fares Deter Visitors to Goa",
-    "summary": "Concerns are growing over local taxi operations in Goa that inflate travel costs and frustrate visitors. Industry observers warn this issue could harm the state's reputation."
-  },
-  {
-    "rank": 9,
-    "category": "Tourism",
-    "headline": "Goa Sees 50% Rise in Tourist Footfall Since 2022",
-    "summary": "Tourist arrivals in Goa have surged by 50% since 2022, with foreign visitor numbers tripling during the same period. The state continues to show strong recovery in travel numbers."
-  },
-  {
-    "rank": 10,
-    "category": "Civic",
-    "headline": "Centre Notifies ST Population in Goa at 1.33 Lakh",
-    "summary": "The Central government has formally notified Goa's Scheduled Tribe population at 1.33 lakh, accounting for 9.9% of the state's total population based on 2001 Census figures."
-  },
-  {
-    "rank": 11,
-    "category": "Civic",
-    "headline": "Goa ST Population Formally Notified by Centre",
-    "summary": "The Union government has recognized Goa's Scheduled Tribe population as 9.9% of the state's total inhabitants. The official notification references figures from the 2001 Census."
-  },
-  {
-    "rank": 12,
-    "category": "Politics",
-    "headline": "ST Notification Paves Way for Reserved Assembly Seats",
-    "summary": "The Centre's notification placing Goa's ST population at 9.9% clears the path for reserving four Assembly constituencies. The move fulfills a long-standing political demand."
-  },
-  {
-    "rank": 13,
-    "category": "Tourism",
-    "headline": "Goa Police Ask X to Block Defamatory Tourism Posts",
-    "summary": "Goa Police have instructed social media platform X to block specific accounts spreading allegedly defamatory content about state tourism. Authorities cited protection of the state's image."
-  },
-  {
-    "rank": 14,
-    "category": "Crime",
-    "headline": "Murder Accused Captured in Goa as Investigation Continues",
-    "summary": "Prime suspect Sanjay was captured in Goa following the murder of an IT professional in Coimbatore. Police continue operations to recover missing evidence related to the case."
-  },
-  {
-    "rank": 15,
-    "category": "Entertainment",
-    "headline": "Uditi Singh Showcases Her 2 BHK Home in Goa",
-    "summary": "Bigg Boss 20 fame Uditi Singh has shared a tour of her 2 BHK home in Goa featuring vibrant interior decor. The living space includes custom jungle wallpapers and festive lights."
-  },
-  {
-    "rank": 16,
-    "category": "Tourism",
-    "headline": "Startup Founder Vows Not to Return Over High Taxi Charges",
-    "summary": "A startup CEO expressed frustration after a local taxi driver charged an extra Rs 700 for a second drop near the same beach. The visitor publicly criticized transportation costs in the state."
-  },
-  {
-    "rank": 17,
-    "category": "General",
-    "headline": "Goa Celebrates Christmas 2026 With Festive Cheer",
-    "summary": "Residents and tourists across Goa celebrated Christmas 2026 with joyful gatherings, traditional midnight masses, and festive decorations. The holiday spirit swept through towns and coastal areas."
-  },
-  {
-    "rank": 18,
-    "category": "Crime",
-    "headline": "Techie Beheading Suspect Arrested by Cops in Goa",
-    "summary": "The boyfriend of a female techie killed in Coimbatore was apprehended by police in Goa. The suspect had fled the scene immediately after committing the crime."
-  },
-  {
-    "rank": 19,
-    "category": "Crime",
-    "headline": "Phone Call From Goa Helps Police Track Murder Suspect",
-    "summary": "Investigators located the suspect in a Coimbatore techie's murder after he made a phone call to his family from Goa. The call allowed law enforcement to quickly pinpoint his whereabouts."
-  },
-  {
-    "rank": 20,
-    "category": "Entertainment",
-    "headline": "Goa Hosts Local Cultural Events and Festivals",
-    "summary": "Goa's arts and cultural lineup features community home festivals, circus performances, and listings highlighting local creative talent. Events are drawing interest from residents and visitors alike."
-  },
-  {
-    "rank": 21,
-    "category": "Crime",
-    "headline": "Police Secure Custody of Techie Murder Suspect in Goa",
-    "summary": "Coimbatore police have arrested the victim's boyfriend in Goa following the murder of a female IT worker. Authorities are continuing searches for missing evidence in the case."
-  },
-  {
-    "rank": 22,
-    "category": "Politics",
-    "headline": "Goa CM Warns Influencers Against Criticising Tourism",
-    "summary": "Chief Minister Pramod Sawant warned social media influencers against posting negative content about Goa tourism, with police requesting action against six X accounts."
-  },
-  {
-    "rank": 23,
-    "category": "Tourism",
-    "headline": "Visitor Criticizes High Costs and Poor Beach Conditions",
-    "summary": "An entrepreneur publicly criticized Goa's tourism scene, citing overpriced taxi rides, sub-par hotel stays, and polluted beaches. The complaints add to growing online backlash regarding visitor experience."
-  },
-  {
-    "rank": 24,
-    "category": "Tourism",
-    "headline": "Indian Travelers Explore New Destinations Beyond Goa",
-    "summary": "Vacation preferences among domestic travelers are shifting as tourists explore lesser-known destinations away from Goa and conventional hill stations. Travel patterns reflect a search for alternative holiday spots."
-  },
-  {
-    "rank": 25,
-    "category": "General",
-    "headline": "Top Vedic Astrologers Highlighted in Goa",
-    "summary": "A feature showcases prominent Vedic astrologers operating in Goa, including Pandit Karkacharya. The report highlights popular practitioners offering astrological consultations in the state."
-  },
-  {
-    "rank": 26,
-    "category": "General",
-    "headline": "Goa Embraces Festive Traditions During Christmas",
-    "summary": "Goa showcased its vibrant holiday customs through music, festive decor, and midnight services. Local communities gathered to preserve traditional Christmas sights and sounds."
-  },
-  {
-    "rank": 27,
-    "category": "Politics",
-    "headline": "Chirag Naik and Milind Prabhu Listed in Congress Candidates List",
-    "summary": "The Congress party's initial list of 11 candidates for the 2027 Goa elections features notable figures, including Chirag Naik and Milind Prabhu. The party aims to consolidate its field presence early."
-  },
-  {
-    "rank": 28,
-    "category": "Politics",
-    "headline": "AAP Accuses BJP and Congress of Defection Tactics",
-    "summary": "Senior AAP leader Sanjay Singh claimed that both BJP and Congress orchestrate political defections in Goa to suit their electoral motives. He questioned the political ethics of both rival parties."
-  },
-  {
-    "rank": 29,
-    "category": "Business",
-    "headline": "Goa Hosts 2026 GCC Summit",
-    "summary": "Moments from the 2026 GCC Summit held in Goa were captured showcasing global corporate leaders meeting in the coastal state. Discussions focused on technology, innovation, and business growth."
-  },
-  {
-    "rank": 30,
-    "category": "Business",
-    "headline": "Deadline Approaching for HoABL Goa Land Launch",
-    "summary": "Real estate firm HoABL announced that its latest land acquisition opportunity in Goa closes on Sunday, December 27. Interested buyers are urged to finalize transactions before the deadline."
-  },
-  {
-    "rank": 31,
-    "category": "Politics",
-    "headline": "Shifting Demographics Impact Goa Electoral Dynamics",
-    "summary": "Electoral strategies in Goa are evolving as political parties navigate the influence of Christian voters alongside Hindu consolidation ahead of upcoming elections. Demographics remain crucial to outcome predictions."
-  },
-  {
-    "rank": 32,
-    "category": "Tourism",
-    "headline": "Data Shows Decline in Tourist Passenger Growth in Goa",
-    "summary": "Recent travel data suggests Goa is experiencing a drop in air and passenger traffic compared to previous trends. Industry analysts warn of changing tourism dynamics in the state."
-  },
-  {
-    "rank": 33,
-    "category": "Crime",
-    "headline": "Details Emerge on Capture of Coimbatore Murder Suspect",
-    "summary": "Accounts detailed how the prime accused in the Coimbatore beheading case was tracked down and arrested by law enforcement in Goa after attempting to hide."
-  },
-  {
-    "rank": 34,
-    "category": "Crime",
-    "headline": "Prime Suspect Detained in Goa Over Techie Murder",
-    "summary": "The main accused in the murder of a female IT worker from Coimbatore has been taken into custody by police while hiding in Goa."
-  },
-  {
-    "rank": 35,
-    "category": "Crime",
-    "headline": "Coimbatore Cops Get Transit Warrant to Extradite Suspect",
-    "summary": "Police in Goa granted a transit warrant to a visiting Coimbatore team to extradite the man accused of beheading his girlfriend before fleeing the state."
-  },
-  {
-    "rank": 36,
-    "category": "Politics",
-    "headline": "ST Population Notified Ahead of 2027 Goa Polls",
-    "summary": "The central government's notification of Goa's 1.33 lakh Scheduled Tribe population officially initiates process steps under the new electoral reservation laws for the 2027 polls."
-  },
-  {
-    "rank": 37,
-    "category": "Crime",
-    "headline": "Youth Arrested in Goa for Beheading Girlfriend",
-    "summary": "A young man accused of murdering his estranged girlfriend in Coimbatore was arrested by police while attempting to evade capture in Goa."
-  },
-  {
-    "rank": 38,
-    "category": "Politics",
-    "headline": "Congress Releases 11 Candidates for 2027 Goa Polls",
-    "summary": "The Congress party officially declared its initial candidates for 11 seats in the upcoming 2027 Goa Assembly elections to jumpstart campaign efforts."
-  },
-  {
-    "rank": 39,
-    "category": "Crime",
-    "headline": "Techie's Severed Head Recovered Day After Goa Arrest",
-    "summary": "Coimbatore police recovered the severed head of the murdered female techie from a local lake, a day after arresting her boyfriend in Goa."
-  },
-  {
-    "rank": 40,
-    "category": "Politics",
-    "headline": "Jack Sukhija Reacts to Congress Candidate List",
-    "summary": "Political observer Jack Sukhija shared insights regarding the Congress party's decision to announce its first list of 11 candidates early for Goa."
-  },
-  {
-    "rank": 41,
-    "category": "Crime",
-    "headline": "Techie Murder Suspect Arrested in Goa",
-    "summary": "Police are investigating the relationship motive behind the Coimbatore techie murder after apprehending the primary suspect, Sanjay, in Goa."
-  },
-  {
-    "rank": 42,
-    "category": "Crime",
-    "headline": "Accused in Coimbatore Beheading Detained in Goa",
-    "summary": "Goa police apprehended the accused in the horrific Coimbatore murder and handed him over to local authorities for questioning and transport."
-  },
-  {
-    "rank": 43,
-    "category": "Crime",
-    "headline": "Murder Accused Picked Up From Goa Market",
-    "summary": "The prime suspect in the Coimbatore beheading case was recognized and arrested while wandering through a public market area in Goa."
-  },
-  {
-    "rank": 44,
-    "category": "Crime",
-    "headline": "Tamil Nadu Police Team Arrives to Take Custody of Accused",
-    "summary": "A Tamil Nadu police team has arrived in Goa to complete legal formalities and take custody of the prime suspect arrested in the murder of an IT professional."
-  },
-  {
-    "rank": 45,
-    "category": "General",
-    "headline": "The History Behind Goa's Festive Kuswar Platter",
-    "summary": "A feature details the origin and culinary traditions behind Kuswar, the traditional Christmas sweet platter prepared in Goan households during the festive season."
-  },
-  {
-    "rank": 46,
-    "category": "Politics",
-    "headline": "Congress Unveils First Candidate List for Goa Elections",
-    "summary": "Congress has taken an early step for the 2027 Goa Assembly elections by publishing the names of 11 candidates selected for various constituencies."
-  },
-  {
-    "rank": 47,
-    "category": "Crime",
-    "headline": "Main Accused in Coimbatore IT Woman Murder Apprehended",
-    "summary": "The prime suspect who fled after killing an IT worker in Coimbatore has been arrested following a targeted operation by Goa law enforcement."
-  },
-  {
-    "rank": 48,
-    "category": "Crime",
-    "headline": "Cops Arrest Murder Accused Near Colva Beach",
-    "summary": "Goa police apprehended the suspect accused of murdering a Coimbatore techie while he was hiding near Colva beach."
-  },
-  {
-    "rank": 49,
-    "category": "Crime",
-    "headline": "Accused Sanjay Arrested in Goa for Swathi's Murder",
-    "summary": "Sanjay, accused of murdering Swathi in Coimbatore, was tracked down and arrested by police teams operating in Goa."
-  },
-  {
-    "rank": 50,
-    "category": "Civic",
-    "headline": "Government Formally Notifies Goa ST Population Share",
-    "summary": "The Union Government published official figures listing Goa's Scheduled Tribe population at 9.9% of the state total, based on 2001 Census data."
+    "category": "Sports",
+    "headline": "Namish Nadkarni Wins Maiden Title at BJK Squash Open",
+    "summary": "Goa's Namish Nadkarni has triumphed by securing his first-ever championship title at the BJK Squash Open. He outperformed competitors in a stellar performance."
   }
 ]
